@@ -35,15 +35,7 @@
 
 ## 两拍启动流程
 
-```mermaid
-flowchart TD
-    A["准备新项目：配置全局 AGENTS.md + 填写初始开场白模板"] --> B["第一拍：只读调研、盘缺口、出方案草图与选型问答"]
-    B --> C{"人工拍板选型、风格与边界"}
-    C -- "补充或调整" --> B
-    C -- "确认拍板" --> D["第二拍：建仓与 .gitignore、整块裁剪并顺号生成项目 docs/决策记录.md"]
-    D --> E["落齐项目文档骨架（含 GUI 界面规范）"]
-    E --> F["确认首次提交授权 -> 进入编码与持续验证"]
-```
+![ai-coding-starter-kit 起手三套文档与两拍启动流程图](./assets/two-phase-bootstrap-flow.png)
 
 ---
 
@@ -90,6 +82,8 @@ ai-coding-starter-kit/
 ├── AGENTS.md                   # 全局 AI 协作规约（含安全删除红线）
 ├── 初始开场白-模板.md           # 新项目两拍启动提示词模板
 ├── 决策记录-通用.md             # 跨项目形态可裁剪通用决策母版
+├── assets/
+│   └── two-phase-bootstrap-flow.png  # 两拍启动与三套文档协作流程图
 ├── README.md                   # 简体中文说明
 ├── README.en.md                # English documentation
 ├── CHANGELOG.md

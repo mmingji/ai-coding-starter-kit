@@ -34,6 +34,8 @@ flowchart TD
     E --> F["Approve initial commit -> Start implementation & verification"]
 ```
 
+> A high-resolution Chinese workflow diagram is also included at [`assets/two-phase-bootstrap-flow.png`](./assets/two-phase-bootstrap-flow.png).
+
 ---
 
 ## What Each Document Does
