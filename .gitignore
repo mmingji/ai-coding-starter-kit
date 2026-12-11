@@ -1,0 +1,11 @@
+# 操作系统与编辑器缓存
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.bak
+*.log
