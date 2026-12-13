@@ -8,7 +8,7 @@
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/Architecture-4--Layer%20Modular-blue.svg" alt="4-Layer Modular">
   <img src="https://img.shields.io/badge/Workflow-Two--Phase%20Bootstrap-brightgreen.svg" alt="Two-Phase Bootstrap">
-  <img src="https://img.shields.io/badge/Compatible-Antigravity%20%7C%20Claude%20Code%20%7C%20Codex%20%7C%20Cursor-blueviolet.svg" alt="Cross-Agent Compatible">
+  <img src="https://img.shields.io/badge/Compatible-Antigravity%20%7C%20DSH%20%7C%20Claude%20Code%20%7C%20Codex%20%7C%20Cursor-blueviolet.svg" alt="Cross-Agent Compatible">
 </p>
 
 一套从真实 AI 协作项目实战中打磨沉淀、按**加载频率与职责边界分层**的 **AI 辅助开发起手套件**：
@@ -21,7 +21,7 @@
   - [`templates/界面规范-模板.md`](./templates/界面规范-模板.md) —— GUI 项目视觉、Token、字号图标与交互约定模板；
   - [`templates/工程与交互避坑清单.md`](./templates/工程与交互避坑清单.md) —— 按项目形态分节的自查 Checklist，在设计评审、编码与提测前按需翻查，无需抄进项目决策记录。
 
-适用于 **Antigravity、Claude Code、Codex、Cursor** 等所有主流 AI 编程工具。
+适用于 **Antigravity、DSH（DeepSeek Harness）、Claude Code、Codex、Cursor** 等所有主流 AI 编程工具。
 
 ---
 
@@ -31,37 +31,13 @@
 
 本套件通过四层解耦兼顾“纪律刚性”与“日常轻快”：
 
-```mermaid
-flowchart TD
-    subgraph L1["第一层：常驻全局（越薄越硬）"]
-        A["templates/AGENTS.md<br/>仅跨场景硬红线与高频协作纪律"]
-    end
-
-    subgraph L2["第二层：按需 Skills（独立仓库维护）"]
-        S["skills/README.md 索引<br/>安全删除 · 本地备份 · 双轨交互巡检<br/>全项目清理 · 上游对接 · 会话交接"]
-    end
-
-    subgraph L3["第三层：立项节奏器"]
-        B["templates/初始开场白-模板.md<br/>轻量两拍：缺口与关键取舍 -> 拍板 -> 建仓落基线"]
-    end
-
-    subgraph L4["第四层：工程知识库（职责清晰拆分）"]
-        D1["templates/决策记录-精简母版.md<br/>架构与可靠性底线 + 文档骨架"]
-        D2["templates/界面规范-模板.md<br/>GUI Token、字号图标与交互规范"]
-        D3["templates/工程与交互避坑清单.md<br/>按形态查阅的 Checklist，不抄进决策记录"]
-    end
-
-    L1 -.->|"按场景触发"| L2
-    L3 -->|"第二拍按需复制"| D1
-    L3 -.->|"GUI 项目落规范"| D2
-    L3 -.->|"评审与提测自查"| D3
-```
+![ai-coding-starter-kit v2.1 四层分层模块化架构图](./assets/four-layer-architecture.png)
 
 ---
 
 ## 四层架构与两拍启动流程图
 
-![ai-coding-starter-kit v2.0 四层架构与两拍启动流程图](./assets/two-phase-bootstrap-flow.png)
+![ai-coding-starter-kit v2.1 四层架构与两拍启动流程图](./assets/two-phase-bootstrap-flow.png)
 
 ---
 
@@ -69,7 +45,7 @@ flowchart TD
 
 | 文件 | 所属层级 | 放哪里 | 解决什么问题 | 演进方式 |
 | --- | --- | --- | --- | --- |
-| [`templates/AGENTS.md`](./templates/AGENTS.md) | 第一层 | 作为开源母版留在模板目录；推荐经引导提示词生成个性化的本机全局规约（如 `~/.gemini/AGENTS.md`、`~/.claude/CLAUDE.md`） | 管住日常高频纪律：优先级、中文沟通、高影响变更拍板、Git 与删除红线、实跑验证 0 跳过与防乱码 | 跨项目常驻生效，保持精干 |
+| [`templates/AGENTS.md`](./templates/AGENTS.md) | 第一层 | 作为开源母版留在模板目录；推荐经引导提示词生成个性化的本机全局规约（如 `~/.gemini/AGENTS.md`、`~/.dsh/AGENTS.md`、`~/.claude/CLAUDE.md`、`~/.codex/AGENTS.md`） | 管住日常高频纪律：优先级、中文沟通、高影响变更拍板、Git 与删除红线、实跑验证 0 跳过与防乱码 | 跨项目常驻生效，保持精干 |
 | [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) | 第一层（引导） | 留在本地模板目录，首次配置时复制发给 AI | 让 AI 只读探测本机 OS/Shell、全局规则路径与已装 Skills，并经 5 题偏好问答生成零假设括号的本机全局规约 | 首次配置或换机时执行一次 |
 | [`skills/README.md`](./skills/README.md) | 第二层 | 索引页；实际 Skills 从独立 Skills 仓库安装至 `~/.agents/skills/` | 按需承载低频或带脚本流程（安全删除、本地备份、双轨巡检、全库清理、上游对接、会话交接） | 独立 Skills 仓库按需演进 |
 | [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) | 第三层 | 留在本地模板目录，每次新项目复制填空作首条消息 | 控住立项节奏：第一拍只调研、出方案与关键分叉问答；第二拍拍板后再建仓、按规模落文档并可选生成项目根 `AGENTS.md` | 每次新建或二开按需填空 |
@@ -91,7 +67,7 @@ git clone https://github.com/mmingji/ai-coding-starter-kit.git <你的 starter-k
 
 ### 第 2 步：安装全局规约与配套 Skills
 
-1. **推荐（AI 自动生成零假设括号的本机版）**：复制 [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) 发给 AI（替换 `<你的 starter-kit 目录>`）。AI 会先只读探测你的操作系统、终端、全局规则路径与已装 Skills，经 5 个简短偏好问答后，为你自动生成零占位、无假设括号的个性化本机全局规约（如 `~/.gemini/AGENTS.md` 或 `~/.claude/CLAUDE.md`），且不改动本仓库母版。
+1. **推荐（AI 自动生成零假设括号的本机版）**：复制 [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) 发给 AI（替换 `<你的 starter-kit 目录>`）。AI 会先只读探测你的操作系统、终端、全局规则路径与已装 Skills，经 5 个简短偏好问答后，为你自动生成零占位、无假设括号的个性化本机全局规约（如 `~/.gemini/AGENTS.md`、`~/.dsh/AGENTS.md` 或 `~/.claude/CLAUDE.md`），且不改动本仓库母版。
    - *手动兜底*：若偏好手动配置，也可直接复制 [`templates/AGENTS.md`](./templates/AGENTS.md) 到对应全局规则路径，按个人情况改写顶部「用户背景」与 Git 本地 `commit` 偏好。
 2. 查看 [`skills/README.md`](./skills/README.md) 从配套仓库 **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)** 按需安装技能（该仓库同样提供独立的 AI 本地化安装引导）；**强烈建议优先安装其中的 `safe-delete`**，确保 AI 所有删除操作均经「工作区围栏 + 6 道硬熔断 + 校验令牌 + 操作系统回收站」执行。
 
@@ -121,6 +97,7 @@ ai-coding-starter-kit/
 ├── skills/
 │   └── README.md                   # 第二层：配套按需 Skills 索引与独立仓库引用
 ├── assets/
+│   ├── four-layer-architecture.png  # 四层分层模块化架构高清图
 │   └── two-phase-bootstrap-flow.png # 两拍启动流程示意高清图
 ├── README.md                       # 简体中文说明
 ├── README.en.md                    # English documentation

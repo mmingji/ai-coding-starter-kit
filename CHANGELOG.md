@@ -2,6 +2,12 @@
 
 本项目变更遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+## [2.1.1] - 2026-12-13
+
+### Added & Changed
+- **补齐 DSH（DeepSeek Harness）全链路兼容说明**：在双语 README 徽章与正文、`skills/README.md` 及 `templates/首次配置引导-提示词.md` 中完整纳入 DSH（`~/.dsh/AGENTS.md` 与 `~/.agents/skills/` / `~/.dsh/skills/`），同步更新 GitHub 仓库简介与 Topics。
+- **统一全仓库视觉图表风格**：新增与流程图同风格的高清四层架构图 `assets/four-layer-architecture.png` 替换默认 Mermaid 框图；同步升级 `assets/two-phase-bootstrap-flow.png` 至 v2.1（补齐 DSH、首次配置引导与第二拍项目根 `AGENTS.md`），并移除英文 README 中重复的 Mermaid 流程图。
+
 ## [2.1.0] - 2026-12-13
 
 ### Added

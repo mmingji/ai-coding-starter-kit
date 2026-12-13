@@ -4,7 +4,7 @@
 
 ## 为什么要把这些能力从 `AGENTS.md` 拆成独立 Skills？
 
-在主流 AI 编程工具（Antigravity、Claude Code、Codex、Cursor 等）中，`AGENTS.md` 是**每轮常驻**的全局上下文，而 Skills 遵循 **Progressive Disclosure（渐进式披露）** 机制——平时仅保留极简名称与触发说明，只有在明确用到对应场景时才加载完整作业流程。
+在主流 AI 编程工具（Antigravity、DSH / DeepSeek Harness、Claude Code、Codex、Cursor 等）中，`AGENTS.md` 是**每轮常驻**的全局上下文，而 Skills 遵循 **Progressive Disclosure（渐进式披露）** 机制——平时仅保留极简名称与触发说明，只有在明确用到对应场景时才加载完整作业流程。
 
 将低频专题流程、带脚本工具和长篇巡检指令拆到独立 Skills 仓库后：
 - `templates/AGENTS.md` 保持精干聚焦，核心安全红线不会被低频细则稀释；
@@ -33,5 +33,5 @@
 
 克隆 [ai-coding-skills](https://github.com/mmingji/ai-coding-skills) 后，推荐直接复制其根目录 [`SETUP-PROMPT.md`](https://github.com/mmingji/ai-coding-skills/blob/main/SETUP-PROMPT.md) 引导 AI 自动完成安装、本机路径实填与验证；也可手动将 `skills/` 下全部或需要的技能目录（每个目录包含 `SKILL.md` 及可选 `scripts/`）复制到对应位置自动发现：
 
-- **全局生效（推荐）**：`~/.agents/skills/<skill-name>/`（Windows 下为 `%USERPROFILE%\.agents\skills\<skill-name>\`）
-- **单项目生效**：`<你的项目根目录>/.agents/skills/<skill-name>/`
+- **全局生效（推荐）**：`~/.agents/skills/<skill-name>/`（Windows 下为 `%USERPROFILE%\.agents\skills\<skill-name>\`，Antigravity、DSH 等主流工具均直接自动发现；DSH 亦支持 `~/.dsh/skills/<skill-name>/`）
+- **单项目生效**：`<你的项目根目录>/.agents/skills/<skill-name>/`（DSH 亦支持 `<项目根目录>/.dsh/skills/<skill-name>/`）
