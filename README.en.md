@@ -5,6 +5,7 @@
 </p>
 
 <p align="left">
+  <a href="https://github.com/mmingji/ai-coding-starter-kit/actions/workflows/validate.yml"><img src="https://github.com/mmingji/ai-coding-starter-kit/actions/workflows/validate.yml/badge.svg" alt="Validate Docs"></a>
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/Architecture-4--Layer%20Modular-blue.svg" alt="4-Layer Modular">
   <img src="https://img.shields.io/badge/Workflow-Two--Phase%20Bootstrap-brightgreen.svg" alt="Two-Phase Bootstrap">
