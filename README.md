@@ -13,7 +13,7 @@
 
 一套从真实 AI 协作项目实战中打磨沉淀、按**加载频率与职责边界分层**的 **AI 辅助开发起手套件**：
 
-- **第一层（常驻全局，越薄越硬）**：[`templates/AGENTS.md`](./templates/AGENTS.md) —— 精简全局作业规约，仅保留跨项目生效的沟通纪律、改动确认边界、Git 与删除红线、实跑验证与密钥安全，避免低频细则稀释 AI 注意力。
+- **第一层（常驻全局，越薄越硬）**：[`templates/AGENTS.md`](./templates/AGENTS.md) —— 精简全局作业规约，仅保留跨项目生效的沟通纪律、改动确认边界、Git 与删除红线、实跑验证与密钥安全，避免低频细则稀释 AI 注意力；配套 [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) 引导 AI 探测本机环境并问答偏好，自动生成零假设括号的个性化本地全局规约。
 - **第二层（按需加载，平时零占用）**：[`skills/README.md`](./skills/README.md) —— 配套按需 Skills 索引（安全删除、本地 Git 备份、双轨全盘交互巡检、全项目清理、上游对接调研、会话交接开场白），由独立 Skills 仓库统一维护。
 - **第三层（立项节奏器）**：[`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) —— 轻量化两拍启动提示词（先调研、盘缺口、给思路与关键分叉问答，拍板后再建仓、按规模落文档进入编码）。
 - **第四层（工程知识库，拆清归属）**：
@@ -69,9 +69,10 @@ flowchart TD
 
 | 文件 | 所属层级 | 放哪里 | 解决什么问题 | 演进方式 |
 | --- | --- | --- | --- | --- |
-| [`templates/AGENTS.md`](./templates/AGENTS.md) | 第一层 | 复制到 AI 工具全局规则路径（如 `~/.gemini/AGENTS.md`、`~/.claude/CLAUDE.md`） | 管住日常高频纪律：优先级、中文沟通、高影响变更拍板、Git 与删除红线、实跑验证 0 跳过与防乱码 | 跨项目常驻生效，保持精干 |
+| [`templates/AGENTS.md`](./templates/AGENTS.md) | 第一层 | 作为开源母版留在模板目录；推荐经引导提示词生成个性化的本机全局规约（如 `~/.gemini/AGENTS.md`、`~/.claude/CLAUDE.md`） | 管住日常高频纪律：优先级、中文沟通、高影响变更拍板、Git 与删除红线、实跑验证 0 跳过与防乱码 | 跨项目常驻生效，保持精干 |
+| [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) | 第一层（引导） | 留在本地模板目录，首次配置时复制发给 AI | 让 AI 只读探测本机 OS/Shell、全局规则路径与已装 Skills，并经 5 题偏好问答生成零假设括号的本机全局规约 | 首次配置或换机时执行一次 |
 | [`skills/README.md`](./skills/README.md) | 第二层 | 索引页；实际 Skills 从独立 Skills 仓库安装至 `~/.agents/skills/` | 按需承载低频或带脚本流程（安全删除、本地备份、双轨巡检、全库清理、上游对接、会话交接） | 独立 Skills 仓库按需演进 |
-| [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) | 第三层 | 留在本地模板目录，每次新项目复制填空作首条消息 | 控住立项节奏：第一拍只调研、出方案与关键分叉问答；第二拍拍板后再建仓、按规模落文档 | 每次新建或二开按需填空 |
+| [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) | 第三层 | 留在本地模板目录，每次新项目复制填空作首条消息 | 控住立项节奏：第一拍只调研、出方案与关键分叉问答；第二拍拍板后再建仓、按规模落文档并可选生成项目根 `AGENTS.md` | 每次新建或二开按需填空 |
 | [`templates/决策记录-精简母版.md`](./templates/决策记录-精简母版.md) | 第四层 | 技术选型定稿后复制到项目 `docs/决策记录.md` | 锁定架构与可靠性底线（单一权威源、防静默降级、时区、并发回滚、权限隔离、文档骨架） | 删去不适用小节后，以项目内版本为权威 |
 | [`templates/界面规范-模板.md`](./templates/界面规范-模板.md) | 第四层 | GUI 项目第二拍复制到项目 `docs/界面规范.md` | 收口颜色 Token、字号图标、错误文案、组件交互形态与项目破例表 | 按项目视觉风格定制，只用于 GUI 项目 |
 | [`templates/工程与交互避坑清单.md`](./templates/工程与交互避坑清单.md) | 第四层 | 留在模板目录，按需随时翻查 | 收纳 PC 中后台、移动端、服务端、CLI、E2E 高频避坑自查项 | 评审与提测前对照检查，不抄进决策记录 |
@@ -90,15 +91,15 @@ git clone https://github.com/mmingji/ai-coding-starter-kit.git <你的 starter-k
 
 ### 第 2 步：安装全局规约与配套 Skills
 
-1. 将 [`templates/AGENTS.md`](./templates/AGENTS.md) 复制到所用 AI 工具的全局规则位置（例如 Antigravity 的 `~/.gemini/AGENTS.md`，或 Claude Code 的 `~/.claude/CLAUDE.md`）。
-2. 按个人情况修改顶部「用户背景」段落（标注了 `【按个人技术背景按需修改】`），并按偏好决定 Git 本地 `commit` 是否开启自动确认豁免。
-3. 查看 [`skills/README.md`](./skills/README.md) 从配套仓库 **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)** 按需安装技能；**强烈建议优先安装其中的 `safe-delete`**，确保 AI 所有删除操作均经「工作区围栏 + 6 道硬熔断 + 校验令牌 + 操作系统回收站」执行。
+1. **推荐（AI 自动生成零假设括号的本机版）**：复制 [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) 发给 AI（替换 `<你的 starter-kit 目录>`）。AI 会先只读探测你的操作系统、终端、全局规则路径与已装 Skills，经 5 个简短偏好问答后，为你自动生成零占位、无假设括号的个性化本机全局规约（如 `~/.gemini/AGENTS.md` 或 `~/.claude/CLAUDE.md`），且不改动本仓库母版。
+   - *手动兜底*：若偏好手动配置，也可直接复制 [`templates/AGENTS.md`](./templates/AGENTS.md) 到对应全局规则路径，按个人情况改写顶部「用户背景」与 Git 本地 `commit` 偏好。
+2. 查看 [`skills/README.md`](./skills/README.md) 从配套仓库 **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)** 按需安装技能（该仓库同样提供独立的 AI 本地化安装引导）；**强烈建议优先安装其中的 `safe-delete`**，确保 AI 所有删除操作均经「工作区围栏 + 6 道硬熔断 + 校验令牌 + 操作系统回收站」执行。
 
 ### 第 3 步：启动一个新项目
 
 1. 复制 [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md)，填写顶部项目上下文，并将 `<你的 starter-kit 目录>` 替换为第 1 步的真实本地路径。
 2. 发给 AI 执行**第一拍**（不写正式代码，聚焦缺口清单、方案思路与关键分叉选型）。
-3. 拍板后让 AI 执行**第二拍**（初始化 Git、按项目规模建立精简文档骨架、复制并按需裁剪 `决策记录-精简母版.md` 与 `界面规范-模板.md`），确认首次提交后进入编码；编码与提测前按需对照 `工程与交互避坑清单.md` 自查。
+3. 拍板后让 AI 执行**第二拍**（初始化 Git、按项目规模建立精简文档骨架、复制并按需裁剪 `决策记录-精简母版.md` 与 `界面规范-模板.md`，并按需在项目根生成命令实填、百行以内的项目级 `AGENTS.md`），确认首次提交后进入编码；编码与提测前按需对照 `工程与交互避坑清单.md` 自查。
 
 ---
 
@@ -111,8 +112,9 @@ git clone https://github.com/mmingji/ai-coding-starter-kit.git <你的 starter-k
 ```text
 ai-coding-starter-kit/
 ├── templates/
-│   ├── AGENTS.md                   # 第一层：精简全局作业规约
-│   ├── 初始开场白-模板.md           # 第三层：轻量化两拍启动模板
+│   ├── AGENTS.md                   # 第一层：精简全局作业规约母版
+│   ├── 首次配置引导-提示词.md       # 第一层引导：AI 探测环境并生成个性化本机全局规约
+│   ├── 初始开场白-模板.md           # 第三层：轻量化两拍启动模板（含第二拍可选项目根 AGENTS.md）
 │   ├── 决策记录-精简母版.md         # 第四层：架构与可靠性判据母版 + 文档骨架
 │   ├── 界面规范-模板.md             # 第四层：GUI 设计 Token 与交互规范模板
 │   └── 工程与交互避坑清单.md        # 第四层：按形态分节的编码与提测自查 Checklist

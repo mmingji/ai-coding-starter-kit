@@ -31,7 +31,7 @@
 
 ## 安装与目录约定（通用跨 Agent）
 
-克隆 [ai-coding-skills](https://github.com/mmingji/ai-coding-skills) 后，将 `skills/` 下全部或需要的技能目录（每个目录包含 `SKILL.md` 及可选 `scripts/`）复制到对应位置即可自动发现：
+克隆 [ai-coding-skills](https://github.com/mmingji/ai-coding-skills) 后，推荐直接复制其根目录 [`SETUP-PROMPT.md`](https://github.com/mmingji/ai-coding-skills/blob/main/SETUP-PROMPT.md) 引导 AI 自动完成安装、本机路径实填与验证；也可手动将 `skills/` 下全部或需要的技能目录（每个目录包含 `SKILL.md` 及可选 `scripts/`）复制到对应位置自动发现：
 
 - **全局生效（推荐）**：`~/.agents/skills/<skill-name>/`（Windows 下为 `%USERPROFILE%\.agents\skills\<skill-name>\`）
 - **单项目生效**：`<你的项目根目录>/.agents/skills/<skill-name>/`

@@ -13,7 +13,7 @@
 
 A battle-tested, **4-layer modular starter kit for bootstrapping AI-assisted software projects** with crisp boundaries, zero context bloat, and high-signal engineering guardrails:
 
-- **Layer 1 — Always-On Global Rules (Slim & Strict)**: [`templates/AGENTS.md`](./templates/AGENTS.md) — Compact cross-project guardrails covering priority, communication, high-impact approval gates, safe file deletion, Git hygiene, strict zero-skip verification, and credential/UTF-8 safety.
+- **Layer 1 — Always-On Global Rules (Slim & Strict)**: [`templates/AGENTS.md`](./templates/AGENTS.md) — Compact cross-project guardrails covering priority, communication, high-impact approval gates, safe file deletion, Git hygiene, strict zero-skip verification, and credential/UTF-8 safety; paired with [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) so an AI agent probes your local OS/shell/skills and generates a clean, zero-placeholder machine-local global rules file.
 - **Layer 2 — On-Demand Skills (Zero Idle Overhead)**: [`skills/README.md`](./skills/README.md) — Index and reference to the companion standalone Skills repository (`safe-delete`, `local-git-backup`, dual-track `interaction-audit`, `project-cleanup`, `api-integration`, and `session-handoff`).
 - **Layer 3 — Project Kickoff Pacer**: [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) — Lightweight Two-Phase Bootstrap prompt (surfaces gaps, architecture sketch, and key trade-offs before scaffolding or coding).
 - **Layer 4 — Modular Engineering Knowledge Base**:
@@ -79,9 +79,10 @@ flowchart TD
 
 | File | Layer | Where to Place | Core Purpose | Lifecycle |
 | --- | --- | --- | --- | --- |
-| [`templates/AGENTS.md`](./templates/AGENTS.md) | Layer 1 | Copy to global agent rules path (e.g. `~/.gemini/AGENTS.md` or `~/.claude/CLAUDE.md`) | Enforces day-to-day discipline: approval gates, Git & deletion guardrails, honest zero-skip verification, secret & UTF-8 safety | Always active; kept intentionally concise |
+| [`templates/AGENTS.md`](./templates/AGENTS.md) | Layer 1 | Template kept in kit; recommended to generate your machine-local global rules file via the guided setup prompt (`~/.gemini/AGENTS.md`, `~/.claude/CLAUDE.md`) | Enforces day-to-day discipline: approval gates, Git & deletion guardrails, honest zero-skip verification, secret & UTF-8 safety | Always active; kept intentionally concise |
+| [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) | Layer 1 (Setup) | Keep locally; copy & paste to AI on first setup | Guides AI to probe OS/shell, existing rule paths & installed skills, then generate a personalized zero-placeholder local global rules file | Run once per machine |
 | [`skills/README.md`](./skills/README.md) | Layer 2 | Reference index; install actual skills into `~/.agents/skills/` from the companion Skills repo | Progressive-disclosure workflows for deletion guardrails, Git backups, dual-track UX audits, repo cleanup, API integration, and session handoff | Maintained independently in the Skills repo |
-| [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) | Layer 3 | Keep locally; copy & fill as the first prompt of a new project | Enforces Two-Phase Bootstrap without overloading Phase 1 or over-documenting small tools | Reused per greenfield or brownfield kickoff |
+| [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) | Layer 3 | Keep locally; copy & fill as the first prompt of a new project | Enforces Two-Phase Bootstrap without overloading Phase 1 or over-documenting small tools (plus optional concise project-root `AGENTS.md` in Phase 2) | Reused per greenfield or brownfield kickoff |
 | [`templates/决策记录-精简母版.md`](./templates/决策记录-精简母版.md) | Layer 4 | Copy into `docs/决策记录.md` after tech stack sign-off | Locks high-value architecture & reliability invariants (single source of truth, no silent fallback, timezones, concurrency, auth, doc skeleton) | Pruned once per project; project copy becomes authoritative |
 | [`templates/界面规范-模板.md`](./templates/界面规范-模板.md) | Layer 4 | Copy into `docs/界面规范.md` in Phase 2 (GUI projects only) | Centralizes semantic color tokens, font/icon defaults, error copy rules, component behaviors, and explicit exceptions | Customized per GUI project |
 | [`templates/工程与交互避坑清单.md`](./templates/工程与交互避坑清单.md) | Layer 4 | Keep locally; consult on demand | Platform-grouped checklist for PC Web/Admin, Mobile/Mini-Program, Backend/Auth, CLI, and long-running E2E suites | Referenced during design review & QA, never copied wholesale into ADRs |
@@ -96,11 +97,11 @@ flowchart TD
    ```
    > Keeping all templates under `templates/` prevents agents from accidentally auto-loading a template `AGENTS.md` as active workspace rules when you open this repository itself.
 2. **Install global rules & companion skills:**
-   - Copy [`templates/AGENTS.md`](./templates/AGENTS.md) to your agent's global rules path and customize the top `用户背景` (user background) block and optional Git auto-commit preference.
+   - **Recommended (AI-guided personalization):** Paste [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) to your agent to probe your OS, shell, rule paths, and installed skills, answer 5 quick preference questions, and generate a tailored, zero-placeholder global rules file without editing the upstream template. *(Manual fallback: copy [`templates/AGENTS.md`](./templates/AGENTS.md) and edit the top background block & Git preference directly.)*
    - Review [`skills/README.md`](./skills/README.md) and install on-demand skills from **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)** — especially `safe-delete` for workspace-jailed recycle-bin deletion with 6 circuit breakers and SHA-256 `plan`/`apply` tokens.
 3. **Kick off a new project:**
    - Copy [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md), fill in project context, and replace `<你的 starter-kit 目录>` with your local path from Step 1.
-   - Run **Phase 1** (read-only audit, sketch, and key trade-off Q&A), approve decisions, then execute **Phase 2** to scaffold the repo and right-sized docs before coding.
+   - Run **Phase 1** (read-only audit, sketch, and key trade-off Q&A), approve decisions, then execute **Phase 2** to scaffold the repo, right-sized docs, and an optional concise project-root `AGENTS.md` populated with real verified commands before coding.
 
 ---
 
