@@ -1,6 +1,6 @@
 ---
-name: 新增通用条款或形态选配包建议（Suggestion）
-about: 提议补充跨项目通用的工程决策、防呆规则或启动模板改进
+name: 新增通用条款、模板或避坑项建议（Suggestion）
+about: 提议补充跨项目通用的工程决策、界面基线、避坑清单或启动模板改进
 title: "[Suggestion] "
 labels: enhancement
 ---

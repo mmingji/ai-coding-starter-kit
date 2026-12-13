@@ -6,46 +6,75 @@
 
 <p align="left">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/Architecture-4--Layer%20Modular-blue.svg" alt="4-Layer Modular">
   <img src="https://img.shields.io/badge/Workflow-Two--Phase%20Bootstrap-brightgreen.svg" alt="Two-Phase Bootstrap">
   <img src="https://img.shields.io/badge/Compatible-Antigravity%20%7C%20Claude%20Code%20%7C%20Codex%20%7C%20Cursor-blueviolet.svg" alt="Cross-Agent Compatible">
 </p>
 
-一套从真实 AI 协作项目实战中打磨沉淀的 **AI 辅助开发项目起手三套文档**：
+一套从真实 AI 协作项目实战中打磨沉淀、按**加载频率与职责边界分层**的 **AI 辅助开发起手套件**：
 
-1. **[AGENTS.md](./AGENTS.md)**：全局作业规约（沟通、改动流程、安全删文件、Git 纪律、验证红线、代码注释与 UI/CLI 底线）。
-2. **[初始开场白-模板.md](./初始开场白-模板.md)**：新项目两拍启动提示词（先调研、盘缺口、给方案与选型问答，拍板后再建仓落文档进入编码）。
-3. **[决策记录-通用.md](./决策记录-通用.md)**：跨形态可裁剪通用工程决策母版（上篇全形态通用核心 + 下篇 Web/移动端/服务端/CLI 五大选配包）。
+- **第一层（常驻全局，越薄越硬）**：[`templates/AGENTS.md`](./templates/AGENTS.md) —— 精简全局作业规约，仅保留跨项目生效的沟通纪律、改动确认边界、Git 与删除红线、实跑验证与密钥安全，避免低频细则稀释 AI 注意力。
+- **第二层（按需加载，平时零占用）**：[`skills/README.md`](./skills/README.md) —— 配套按需 Skills 索引（安全删除、本地 Git 备份、双轨全盘交互巡检、全项目清理、上游对接调研、会话交接开场白），由独立 Skills 仓库统一维护。
+- **第三层（立项节奏器）**：[`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) —— 轻量化两拍启动提示词（先调研、盘缺口、给思路与关键分叉问答，拍板后再建仓、按规模落文档进入编码）。
+- **第四层（工程知识库，拆清归属）**：
+  - [`templates/决策记录-精简母版.md`](./templates/决策记录-精简母版.md) —— 精简跨项目架构与可靠性判据母版，同时作为文档骨架与单一归属的唯一权威源；
+  - [`templates/界面规范-模板.md`](./templates/界面规范-模板.md) —— GUI 项目视觉、Token、字号图标与交互约定模板；
+  - [`templates/工程与交互避坑清单.md`](./templates/工程与交互避坑清单.md) —— 按项目形态分节的自查 Checklist，在设计评审、编码与提测前按需翻查，无需抄进项目决策记录。
 
 适用于 **Antigravity、Claude Code、Codex、Cursor** 等所有主流 AI 编程工具。
 
 ---
 
-## 为什么需要起手三套文档
+## 为什么采用四层分层架构
 
-直接让 AI 边聊边写代码，往往在中后期遇到四个高频痛点：
+直接让 AI 边聊边写代码，常遇到“前期不问清就闷头写、口径漂移、不实跑验证就宣称通过、长会话失忆”四大痛点；而如果把所有经验一股脑堆进常驻 `AGENTS.md` 或巨型决策母版，又会出现**上下文稀释、日常协作过重、过拟合历史项目**的新问题。
 
-- **前期不问清楚就闷头写**：需求缺口和隐含假设被 AI 悄悄默认，写到一半整块返工。
-- **口径到处散落、改一处忘三处**：文档、代码、注释各说各话，几轮会话后连自己都记不清当初为什么这样定。
-- **缺乏工程底线与安全刹车**：不跑真实启动验证就宣称通过、乱删文件、把密钥或乱码写进仓库。
-- **长会话失忆**：上下文压缩后忘掉前序约定，换一个新会话又得从头交代一遍。
+本套件通过四层解耦兼顾“纪律刚性”与“日常轻快”：
 
-这三套文档分别负责**定纪律（规约）**、**控节奏（两拍启动）**、**锁判据（可裁剪决策母版）**，让每一个新项目从第一句对话起就走在稳定、可追溯、低返工的轨道上。
+```mermaid
+flowchart TD
+    subgraph L1["第一层：常驻全局（越薄越硬）"]
+        A["templates/AGENTS.md<br/>仅跨场景硬红线与高频协作纪律"]
+    end
+
+    subgraph L2["第二层：按需 Skills（独立仓库维护）"]
+        S["skills/README.md 索引<br/>安全删除 · 本地备份 · 双轨交互巡检<br/>全项目清理 · 上游对接 · 会话交接"]
+    end
+
+    subgraph L3["第三层：立项节奏器"]
+        B["templates/初始开场白-模板.md<br/>轻量两拍：缺口与关键取舍 -> 拍板 -> 建仓落基线"]
+    end
+
+    subgraph L4["第四层：工程知识库（职责清晰拆分）"]
+        D1["templates/决策记录-精简母版.md<br/>架构与可靠性底线 + 文档骨架"]
+        D2["templates/界面规范-模板.md<br/>GUI Token、字号图标与交互规范"]
+        D3["templates/工程与交互避坑清单.md<br/>按形态查阅的 Checklist，不抄进决策记录"]
+    end
+
+    L1 -.->|"按场景触发"| L2
+    L3 -->|"第二拍按需复制"| D1
+    L3 -.->|"GUI 项目落规范"| D2
+    L3 -.->|"评审与提测自查"| D3
+```
 
 ---
 
 ## 两拍启动流程
 
-![ai-coding-starter-kit 起手三套文档与两拍启动流程图](./assets/two-phase-bootstrap-flow.png)
+![ai-coding-starter-kit 两拍启动流程图](./assets/two-phase-bootstrap-flow.png)
 
 ---
 
-## 三套文档定位与配合关系
+## 文件定位与使用方式总览
 
-| 文档 | 放哪里 | 解决什么问题 | 演进方式 |
-| --- | --- | --- | --- |
-| [AGENTS.md](./AGENTS.md) | 放进 AI 工具全局配置目录（如 `~/.gemini/AGENTS.md`、`~/.claude/CLAUDE.md` 等） | 管住 AI 的日常协作行为：沟通口径、改动确认、安全删文件、本地 Git、验证 0 跳过与防乱码 | 跨项目常驻生效，按需微调 |
-| [初始开场白-模板.md](./初始开场白-模板.md) | 留在本地模板目录，每次开新项目复制填写作为第一条消息 | 强制 AI 先执行「第一拍（调研/缺口/草图/选型问答）」停下等拍板，再执行「第二拍（建仓/裁剪文档/落设计规范）」 | 每次新建或二开项目按需填空使用 |
-| [决策记录-通用.md](./决策记录-通用.md) | 留在本地模板目录，技术选型定稿后复制到新项目 `docs/决策记录.md` | 把高频工程坑沉淀成可检查的判据：上篇 4 章全形态必看，下篇 5 套选配包（GUI / PC 中后台 / 移动与小程序 / 多账号服务端 / CLI）按项目形态整块裁剪 | 复制进项目后一次性裁剪顺号，之后只以项目内 `docs/决策记录.md` 为权威 |
+| 文件 | 所属层级 | 放哪里 | 解决什么问题 | 演进方式 |
+| --- | --- | --- | --- | --- |
+| [`templates/AGENTS.md`](./templates/AGENTS.md) | 第一层 | 复制到 AI 工具全局规则路径（如 `~/.gemini/AGENTS.md`、`~/.claude/CLAUDE.md`） | 管住日常高频纪律：优先级、中文沟通、高影响变更拍板、Git 与删除红线、实跑验证 0 跳过与防乱码 | 跨项目常驻生效，保持精干 |
+| [`skills/README.md`](./skills/README.md) | 第二层 | 索引页；实际 Skills 从独立 Skills 仓库安装至 `~/.agents/skills/` | 按需承载低频或带脚本流程（安全删除、本地备份、双轨巡检、全库清理、上游对接、会话交接） | 独立 Skills 仓库按需演进 |
+| [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) | 第三层 | 留在本地模板目录，每次新项目复制填空作首条消息 | 控住立项节奏：第一拍只调研、出方案与关键分叉问答；第二拍拍板后再建仓、按规模落文档 | 每次新建或二开按需填空 |
+| [`templates/决策记录-精简母版.md`](./templates/决策记录-精简母版.md) | 第四层 | 技术选型定稿后复制到项目 `docs/决策记录.md` | 锁定架构与可靠性底线（单一权威源、防静默降级、时区、并发回滚、权限隔离、文档骨架） | 删去不适用小节后，以项目内版本为权威 |
+| [`templates/界面规范-模板.md`](./templates/界面规范-模板.md) | 第四层 | GUI 项目第二拍复制到项目 `docs/界面规范.md` | 收口颜色 Token、字号图标、错误文案、组件交互形态与项目破例表 | 按项目视觉风格定制，只用于 GUI 项目 |
+| [`templates/工程与交互避坑清单.md`](./templates/工程与交互避坑清单.md) | 第四层 | 留在模板目录，按需随时翻查 | 收纳 PC 中后台、移动端、服务端、CLI、E2E 高频避坑自查项 | 评审与提测前对照检查，不抄进决策记录 |
 
 ---
 
@@ -54,43 +83,51 @@
 ### 第 1 步：克隆本仓库到本地模板目录
 
 ```bash
-git clone https://github.com/mmingji/ai-coding-starter-kit.git <你的通用模板目录>
+git clone https://github.com/mmingji/ai-coding-starter-kit.git <你的 starter-kit 目录>
 ```
 
-### 第 2 步：接入全局规约并按个人背景微调
+> 将所有模板统一收口在 `templates/` 下，可以避免你用 AI 打开本仓库维护模板时，根目录的 `AGENTS.md` 被自动当成当前项目规则注入。
 
-1. 将本仓库的 [AGENTS.md](./AGENTS.md) 复制到你所用 AI 工具的全局规则位置（例如 Antigravity 的 `~/.gemini/AGENTS.md`，或 Claude Code 的 `~/.claude/CLAUDE.md`）。
-2. 检查并按需修改 `AGENTS.md` 中「代码与注释」第 1 条（标注了 `【按个人技术背景按需修改】` 的背景描述），让 AI 精准知道你擅长什么、哪一层需要它讲得更细。
-3. **强烈建议配套安装安全删除技能**：`AGENTS.md` 改动流程第 8 条已预置强制安全删除红线，配合 **[agent-safe-delete](https://github.com/mmingji/agent-safe-delete)** 可确保 AI 任何删除操作均走「工作区围栏 + 6 道熔断 + 系统回收站」，彻底杜绝误删盘符根目录的风险。
+### 第 2 步：安装全局规约与配套 Skills
+
+1. 将 [`templates/AGENTS.md`](./templates/AGENTS.md) 复制到所用 AI 工具的全局规则位置（例如 Antigravity 的 `~/.gemini/AGENTS.md`，或 Claude Code 的 `~/.claude/CLAUDE.md`）。
+2. 按个人情况修改顶部「用户背景」段落（标注了 `【按个人技术背景按需修改】`），并按偏好决定 Git 本地 `commit` 是否开启自动确认豁免。
+3. 查看 [`skills/README.md`](./skills/README.md) 按需安装配套 Skills；**强烈建议优先安装 [agent-safe-delete](https://github.com/mmingji/agent-safe-delete)**，确保 AI 所有删除操作均经「工作区围栏 + 6 道硬熔断 + 校验令牌 + 操作系统回收站」执行。
 
 ### 第 3 步：启动一个新项目
 
-1. 复制 [初始开场白-模板.md](./初始开场白-模板.md)，填好顶部的「工作区、项目背景、现状与运行环境、硬约束、本期边界」，并将模板内的 `<你的通用模板目录>` 替换为你第 1 步的真实本地路径。
-2. 将整段开场白发给 AI，先完成**第一拍**（不写正式代码，只看缺口表、方案草图与选型问答）。
-3. 勾选拍板后，让 AI 执行**第二拍**（初始化 Git、复制并整块裁剪 `决策记录-通用.md` 顺号、落齐文档骨架），再进入编码阶段。
+1. 复制 [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md)，填写顶部项目上下文，并将 `<你的 starter-kit 目录>` 替换为第 1 步的真实本地路径。
+2. 发给 AI 执行**第一拍**（不写正式代码，聚焦缺口清单、方案思路与关键分叉选型）。
+3. 拍板后让 AI 执行**第二拍**（初始化 Git、按项目规模建立精简文档骨架、复制并按需裁剪 `决策记录-精简母版.md` 与 `界面规范-模板.md`），确认首次提交后进入编码；编码与提测前按需对照 `工程与交互避坑清单.md` 自查。
 
 ---
 
 ## 配套项目
 
-- **[agent-safe-delete](https://github.com/mmingji/agent-safe-delete)**：跨 Agent 通用安全删除技能与零依赖守护脚本（工作区围栏 + 6 道硬熔断 + `plan`/`apply` 防篡改校验令牌 + 操作系统回收站），与本仓库 `AGENTS.md` 第 8 条无缝联动。
+- **[agent-safe-delete](https://github.com/mmingji/agent-safe-delete)**：跨 Agent 通用安全删除技能与零依赖守护脚本（工作区围栏 + 6 道硬熔断 + `plan`/`apply` 校验令牌 + 系统回收站），与本套件 `templates/AGENTS.md` 删除红线直接联动。
+- **独立 Skills 合集仓库（规划中）**：详见 [`skills/README.md`](./skills/README.md)，将统一收录 `safe-delete`、`local-git-backup` 与从原规约拆离的 4 个工作流 Skill。
 
 ## 仓库目录结构
 
 ```text
 ai-coding-starter-kit/
-├── AGENTS.md                   # 全局 AI 协作规约（含安全删除红线）
-├── 初始开场白-模板.md           # 新项目两拍启动提示词模板
-├── 决策记录-通用.md             # 跨项目形态可裁剪通用决策母版
+├── templates/
+│   ├── AGENTS.md                   # 第一层：精简全局作业规约
+│   ├── 初始开场白-模板.md           # 第三层：轻量化两拍启动模板
+│   ├── 决策记录-精简母版.md         # 第四层：架构与可靠性判据母版 + 文档骨架
+│   ├── 界面规范-模板.md             # 第四层：GUI 设计 Token 与交互规范模板
+│   └── 工程与交互避坑清单.md        # 第四层：按形态分节的编码与提测自查 Checklist
+├── skills/
+│   └── README.md                   # 第二层：配套按需 Skills 索引与独立仓库引用
 ├── assets/
-│   └── two-phase-bootstrap-flow.png  # 两拍启动与三套文档协作流程图
-├── README.md                   # 简体中文说明
-├── README.en.md                # English documentation
+│   └── two-phase-bootstrap-flow.png # 两拍启动流程示意高清图
+├── README.md                       # 简体中文说明
+├── README.en.md                    # English documentation
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md
-├── LICENSE                     # MIT License
+├── LICENSE                         # MIT License
 └── .github/
-    └── ISSUE_TEMPLATE/         # Issue 模板
+    └── ISSUE_TEMPLATE/             # Issue 模板
 ```
 
 ## License

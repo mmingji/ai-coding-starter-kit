@@ -2,6 +2,24 @@
 
 本项目变更遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+## [2.0.0] - 2026-12-13
+
+### Changed
+- **架构升级为四层分层套件**：将原顶层三份文档统一重整迁入 `templates/`，避免维护本仓库时根目录 `AGENTS.md` 被 AI 误加载为当前项目规则，并彻底消除跨文档重复与职责越界。
+- **大幅瘦身全局规约 (`templates/AGENTS.md`)**：体积压缩约 51%（由 10.0 KB / 57 行精简至 4.9 KB / 29 行），仅保留跨项目高频协作与安全硬红线；将「用户背景」独立置顶；开源版 Git 策略改为“默认每次本地 `commit` 前确认，附自动本地提交可选注释”；删除红线解耦私有脚本命令参数，保留策略底线与 `safe-delete` 可选联动。
+- **轻量化两拍开场白 (`templates/初始开场白-模板.md`)**：取消“无分叉也要硬凑选择题”；GUI 线框图改为默认页面清单 + Mermaid 流程图（HTML 线框图按需勾选）；视觉风格调研支持与技术选型分步避免单轮过载；移除冗余重复细则与结尾咒语。
+- **拆分原 `决策记录-通用.md` 为职责单一的三份模板**：
+  - `templates/决策记录-精简母版.md`：仅留约 21 条高价值架构/可靠性判据，并作为文档骨架与单一归属的唯一权威源；
+  - `templates/界面规范-模板.md`：统一收口原 `AGENTS.md` 的 GUI 底线与原决策母版的视觉/组件交互约定，增加 Token 映射表与破例登记表；
+  - `templates/工程与交互避坑清单.md`：收纳各项目形态高频工程与交互防坑 Checklist，按需查阅，不再强制抄录进项目决策记录。
+- 同步更新中英文 `README.md` / `README.en.md`，新增四层架构 Mermaid 图与新目录指引。
+
+### Added
+- 新增 `skills/README.md`：作为第二层配套按需 Skills 索引与独立 Skills 仓库引用入口，完整登记 `safe-delete`、`local-git-backup` 以及从原 `AGENTS.md` 拆离的 4 个工作流 Skill（含升级为通用双轨制的 `interaction-audit`、`project-cleanup`、`api-integration`、`session-handoff`）。
+
+### Removed
+- 从仓库顶层移除旧版 `AGENTS.md`、`初始开场白-模板.md` 与 `决策记录-通用.md`（内容已分别重构迁入 `templates/` 与 `skills/README.md`，历史版本仍可在 v1.0.0 Git 提交中回溯）。
+
 ## [1.0.0] - 2026-12-11
 
 ### Added
