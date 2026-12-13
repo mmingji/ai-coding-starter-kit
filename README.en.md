@@ -59,9 +59,9 @@ flowchart TD
 
 ---
 
-## Two-Phase Bootstrap Workflow
+## 4-Layer Architecture & Two-Phase Bootstrap Flow
 
-> A high-resolution Chinese workflow diagram is included at [`assets/two-phase-bootstrap-flow.png`](./assets/two-phase-bootstrap-flow.png).
+![ai-coding-starter-kit v2.0 4-Layer Architecture & Two-Phase Bootstrap Flow](./assets/two-phase-bootstrap-flow.png)
 
 ```mermaid
 flowchart TD
@@ -97,17 +97,16 @@ flowchart TD
    > Keeping all templates under `templates/` prevents agents from accidentally auto-loading a template `AGENTS.md` as active workspace rules when you open this repository itself.
 2. **Install global rules & companion skills:**
    - Copy [`templates/AGENTS.md`](./templates/AGENTS.md) to your agent's global rules path and customize the top `用户背景` (user background) block and optional Git auto-commit preference.
-   - Review [`skills/README.md`](./skills/README.md) to install on-demand skills — especially **[agent-safe-delete](https://github.com/mmingji/agent-safe-delete)** for workspace-jailed recycle-bin deletion with 6 circuit breakers and SHA-256 `plan`/`apply` tokens.
+   - Review [`skills/README.md`](./skills/README.md) and install on-demand skills from **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)** — especially `safe-delete` for workspace-jailed recycle-bin deletion with 6 circuit breakers and SHA-256 `plan`/`apply` tokens.
 3. **Kick off a new project:**
    - Copy [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md), fill in project context, and replace `<你的 starter-kit 目录>` with your local path from Step 1.
    - Run **Phase 1** (read-only audit, sketch, and key trade-off Q&A), approve decisions, then execute **Phase 2** to scaffold the repo and right-sized docs before coding.
 
 ---
 
-## Companion Repositories
+## Companion Repository
 
-- **[agent-safe-delete](https://github.com/mmingji/agent-safe-delete)**: Cross-agent safe deletion skill and zero-dependency Node.js guard script that pairs directly with the deletion rule in `templates/AGENTS.md`.
-- **Standalone Companion Skills Repo (Planned)**: See [`skills/README.md`](./skills/README.md) for the full 6-skill roster (`safe-delete`, `local-git-backup`, `interaction-audit`, `project-cleanup`, `api-integration`, `session-handoff`).
+- **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)**: Cross-agent on-demand skills collection housing all 6 companion skills — `safe-delete` (zero-dependency Node.js recycle-bin guard pairing with `templates/AGENTS.md`), `local-git-backup`, dual-track `interaction-audit`, `project-cleanup`, `api-integration`, and `session-handoff`. See [`skills/README.md`](./skills/README.md).
 
 ## License
 

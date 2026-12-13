@@ -12,10 +12,10 @@
   - `templates/决策记录-精简母版.md`：仅留约 21 条高价值架构/可靠性判据，并作为文档骨架与单一归属的唯一权威源；
   - `templates/界面规范-模板.md`：统一收口原 `AGENTS.md` 的 GUI 底线与原决策母版的视觉/组件交互约定，增加 Token 映射表与破例登记表；
   - `templates/工程与交互避坑清单.md`：收纳各项目形态高频工程与交互防坑 Checklist，按需查阅，不再强制抄录进项目决策记录。
-- 同步更新中英文 `README.md` / `README.en.md`，新增四层架构 Mermaid 图与新目录指引。
+- 同步更新中英文 `README.md` / `README.en.md`，新增四层架构 Mermaid 图、重绘 v2.0 高清流程图 `assets/two-phase-bootstrap-flow.png`，并在 `templates/AGENTS.md` 保留轻量化会话切换提醒钩子、在 `templates/决策记录-精简母版.md` 保留“框架自带不删判据”与文档卫生防膨纪律。
 
 ### Added
-- 新增 `skills/README.md`：作为第二层配套按需 Skills 索引与独立 Skills 仓库引用入口，完整登记 `safe-delete`、`local-git-backup` 以及从原 `AGENTS.md` 拆离的 4 个工作流 Skill（含升级为通用双轨制的 `interaction-audit`、`project-cleanup`、`api-integration`、`session-handoff`）。
+- 新增 `skills/README.md`：作为第二层配套按需 Skills 索引并正式链接独立合集仓库 [ai-coding-skills](https://github.com/mmingji/ai-coding-skills)，完整收录 `safe-delete`、`local-git-backup` 以及从原 `AGENTS.md` 拆离的 4 个工作流 Skill（含升级为通用双轨制的 `interaction-audit`、`project-cleanup`、`api-integration`、`session-handoff`）。
 
 ### Removed
 - 从仓库顶层移除旧版 `AGENTS.md`、`初始开场白-模板.md` 与 `决策记录-通用.md`（内容已分别重构迁入 `templates/` 与 `skills/README.md`，历史版本仍可在 v1.0.0 Git 提交中回溯）。
@@ -24,5 +24,5 @@
 
 ### Added
 - 发布 AI 辅助开发项目起手三套核心文档：`AGENTS.md`（全局作业规约）、`初始开场白-模板.md`（两拍启动模板）与 `决策记录-通用.md`（跨项目形态可裁剪决策母版）。
-- 内置安全删除约束红线，联动配套仓库 [agent-safe-delete](https://github.com/mmingji/agent-safe-delete)。
+- 内置安全删除约束红线，联动配套安全删除技能（早期独立为 `agent-safe-delete`，v2.0 起已统一整合至 [ai-coding-skills](https://github.com/mmingji/ai-coding-skills)）。
 - 提供中英文双语 README、两拍启动 Mermaid 流程图与开源协作标准文件。

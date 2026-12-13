@@ -14,24 +14,24 @@
 
 ## 独立 Skills 仓库引用
 
-> **配套 Skills 仓库（规划中 / 待替换真实链接）**：`<your-skills-repo>`（独立维护以下全部 6 个可安装 Skill；其中安全删除当前已先行发布于独立仓库 [agent-safe-delete](https://github.com/mmingji/agent-safe-delete)，后续将统一整合或同步维护。）
+> **配套 Skills 仓库**：[mmingji/ai-coding-skills](https://github.com/mmingji/ai-coding-skills)（统一维护以下全部 6 个可安装 Skill，含零依赖 Node.js 安全删除脚本与回归测试；克隆该仓库即可按需或一键装齐。）
 
 ### 配套 Skills 清单（6 项）
 
-| Skill 名称 | 权限属性 | 职责与核心能力 | 建议触发时机 | 当前状态 |
+| Skill 名称 | 权限属性 | 职责与核心能力 | 建议触发时机 | 仓库位置 |
 | --- | --- | --- | --- | --- |
-| `safe-delete` | 写操作（回收站 + 熔断） | 零依赖 Node.js 守护脚本，提供工作区围栏、6 道硬熔断、`plan`/`apply` 防篡改校验令牌与操作系统回收站删除，与 `templates/AGENTS.md` 删除红线直接联动 | 任意文件或目录删除时强制触发 | 已发布于 [agent-safe-delete](https://github.com/mmingji/agent-safe-delete) |
-| `local-git-backup` | 只读打包归档 | 校验工作区状态后使用 `git bundle` 打包完整提交历史，盘点 `.gitignore` 中的重要素材并提示敏感文件加密 | 项目阶段归档、迁移或本地冷备份时 | 计划并入独立 Skills 仓库 |
-| `interaction-audit` | **严格只读** | **全盘交互巡检（双轨并行、分开汇报、不擅自改代码）**：<br>① **轨道 A（存量实现全链路排雷）**：按真实用户多步路径逐模块源码取证走查跨页/跨接口联动、增删改切同步与残留、空态/极值/时区/弱网回滚/并发重入/遮挡滚动冲突与统计口径一致性，分级附源码依据与修复选项；<br>② **轨道 B（脱离现状的通用体验与产品缺口审视）**：主动剥离既有页面结构与历史“暂不做”惯性，按“首次上手 → 日常高频 → 长期留存”全周期对照同品类成熟产品预期，按项目形态聚焦高频可达与减步、归属感/个性化、结果解释与正反馈、容错与资产安全感、长期维护成本等维度，按「用户痛点 + 建议方案 + 影响面与改动量级（小/中/大）」单列供拍板 | 核心功能跑通后、提测前、或评估产品体验断层时 | 计划并入独立 Skills 仓库（自原 `AGENTS.md` 抽离并升级为通用双轨版） |
-| `project-cleanup` | 读写清理（删文件走确认） | **全项目扫一遍**：清理无用文件（经 `safe-delete` 确认）、过时/重复注释、死代码、空函数与乱码，补齐缺失关键注释，精炼文档并对齐全库口径 | 大重构收尾、阶段合并或清理代码债时 | 计划并入独立 Skills 仓库（自原 `AGENTS.md` 抽离） |
-| `api-integration` | 调研与建档 | **上游对接与调研**：盘点本次实需接口 vs 上游全量并产出接口清单（路径/方法/已读/未读，不靠猜名检索），遇修订措辞回溯旧文不跳整篇，按四类差异对照表（双方都有 / 上游有我方未接 / 我方有上游没有 / 都没有）维护并定期瘦身《对接说明》 | 接入第三方系统或上游接口包更新时 | 计划并入独立 Skills 仓库（自原 `AGENTS.md` 抽离） |
-| `session-handoff` | 只读生成交接稿 | **会话交接开场白**：按标准结构生成简洁、可粘贴的下一会话开场白（工作区路径与状态、分支/最新提交、必读文档顺序、当前基线、待办遗留、本轮任务） | 长会话切换主题、上下文变重或跨天续作前 | 计划并入独立 Skills 仓库（自原 `AGENTS.md` 抽离） |
+| `safe-delete` | 写操作（回收站 + 熔断） | 零依赖 Node.js 守护脚本，提供工作区围栏、6 道硬熔断、`plan`/`apply` 防篡改校验令牌与操作系统回收站删除，与 `templates/AGENTS.md` 删除红线直接联动 | 任意文件或目录删除时强制触发 | [`skills/safe-delete`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/safe-delete) |
+| `local-git-backup` | 只读打包归档 | 校验工作区状态后使用 `git bundle` 打包完整提交历史，盘点 `.gitignore` 中的重要素材并提示敏感文件加密 | 项目阶段归档、迁移或本地冷备份时 | [`skills/local-git-backup`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/local-git-backup) |
+| `interaction-audit` | **严格只读** | **全盘交互巡检（双轨并行、分开汇报、不擅自改代码）**：<br>① **轨道 A（存量实现全链路排雷）**：按真实用户多步路径逐模块源码取证走查跨页/跨接口联动、增删改切同步与残留、空态/极值/时区/弱网回滚/并发重入/遮挡滚动冲突与统计口径一致性，分级附源码依据与修复选项；<br>② **轨道 B（脱离现状的通用体验与产品缺口审视）**：主动剥离既有页面结构与历史“暂不做”惯性，按“首次上手 → 日常高频 → 长期留存”全周期对照同品类成熟产品预期，按项目形态聚焦高频可达与减步、归属感/个性化、结果解释与正反馈、容错与资产安全感、长期维护成本等维度，按「用户痛点 + 建议方案 + 影响面与改动量级（小/中/大）」单列供拍板 | 核心功能跑通后、提测前、或评估产品体验断层时 | [`skills/interaction-audit`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/interaction-audit) |
+| `project-cleanup` | 读写清理（删文件走确认） | **全项目扫一遍**：清理无用文件（经 `safe-delete` 确认）、过时/重复注释、死代码、空函数与乱码，补齐缺失关键注释，精炼文档并对齐全库口径 | 大重构收尾、阶段合并或清理代码债时 | [`skills/project-cleanup`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/project-cleanup) |
+| `api-integration` | 调研与建档 | **上游对接与调研**：盘点本次实需接口 vs 上游全量并产出接口清单（路径/方法/已读/未读，不靠猜名检索），遇修订措辞回溯旧文不跳整篇，按四类差异对照表（双方都有 / 上游有我方未接 / 我方有上游没有 / 都没有）维护并定期瘦身《对接说明》 | 接入第三方系统或上游接口包更新时 | [`skills/api-integration`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/api-integration) |
+| `session-handoff` | 只读生成交接稿 | **会话交接开场白**：按标准结构生成简洁、可粘贴的下一会话开场白（工作区路径与状态、分支/最新提交、必读文档顺序、当前基线、待办遗留、本轮任务） | 长会话切换主题、上下文变重或跨天续作前 | [`skills/session-handoff`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/session-handoff) |
 
 ---
 
 ## 安装与目录约定（通用跨 Agent）
 
-克隆独立 Skills 仓库后，将需要的技能目录（每个目录包含 `SKILL.md` 及可选 `scripts/`）复制到对应位置即可自动发现：
+克隆 [ai-coding-skills](https://github.com/mmingji/ai-coding-skills) 后，将 `skills/` 下全部或需要的技能目录（每个目录包含 `SKILL.md` 及可选 `scripts/`）复制到对应位置即可自动发现：
 
-- **全局生效（推荐）**：`~/.agents/skills/<skill-name>/`（或对应工具的全局技能目录）
+- **全局生效（推荐）**：`~/.agents/skills/<skill-name>/`（Windows 下为 `%USERPROFILE%\.agents\skills\<skill-name>\`）
 - **单项目生效**：`<你的项目根目录>/.agents/skills/<skill-name>/`

@@ -59,9 +59,9 @@ flowchart TD
 
 ---
 
-## 两拍启动流程
+## 四层架构与两拍启动流程图
 
-![ai-coding-starter-kit 两拍启动流程图](./assets/two-phase-bootstrap-flow.png)
+![ai-coding-starter-kit v2.0 四层架构与两拍启动流程图](./assets/two-phase-bootstrap-flow.png)
 
 ---
 
@@ -92,7 +92,7 @@ git clone https://github.com/mmingji/ai-coding-starter-kit.git <你的 starter-k
 
 1. 将 [`templates/AGENTS.md`](./templates/AGENTS.md) 复制到所用 AI 工具的全局规则位置（例如 Antigravity 的 `~/.gemini/AGENTS.md`，或 Claude Code 的 `~/.claude/CLAUDE.md`）。
 2. 按个人情况修改顶部「用户背景」段落（标注了 `【按个人技术背景按需修改】`），并按偏好决定 Git 本地 `commit` 是否开启自动确认豁免。
-3. 查看 [`skills/README.md`](./skills/README.md) 按需安装配套 Skills；**强烈建议优先安装 [agent-safe-delete](https://github.com/mmingji/agent-safe-delete)**，确保 AI 所有删除操作均经「工作区围栏 + 6 道硬熔断 + 校验令牌 + 操作系统回收站」执行。
+3. 查看 [`skills/README.md`](./skills/README.md) 从配套仓库 **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)** 按需安装技能；**强烈建议优先安装其中的 `safe-delete`**，确保 AI 所有删除操作均经「工作区围栏 + 6 道硬熔断 + 校验令牌 + 操作系统回收站」执行。
 
 ### 第 3 步：启动一个新项目
 
@@ -104,8 +104,7 @@ git clone https://github.com/mmingji/ai-coding-starter-kit.git <你的 starter-k
 
 ## 配套项目
 
-- **[agent-safe-delete](https://github.com/mmingji/agent-safe-delete)**：跨 Agent 通用安全删除技能与零依赖守护脚本（工作区围栏 + 6 道硬熔断 + `plan`/`apply` 校验令牌 + 系统回收站），与本套件 `templates/AGENTS.md` 删除红线直接联动。
-- **独立 Skills 合集仓库（规划中）**：详见 [`skills/README.md`](./skills/README.md)，将统一收录 `safe-delete`、`local-git-backup` 与从原规约拆离的 4 个工作流 Skill。
+- **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)**：跨 Agent 通用按需技能合集仓库，统一维护全部 6 项配套技能——`safe-delete`（零依赖 Node.js 安全删除守护脚本，与本套件 `templates/AGENTS.md` 删除红线直接联动）、`local-git-backup`、`interaction-audit`（双轨只读巡检）、`project-cleanup`、`api-integration` 与 `session-handoff`。详见 [`skills/README.md`](./skills/README.md)。
 
 ## 仓库目录结构
 
