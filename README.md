@@ -15,7 +15,7 @@
 一套从真实 AI 协作项目实战中打磨沉淀、按**加载频率与职责边界分层**的 **AI 辅助开发起手套件**：
 
 - **第一层（常驻全局，越薄越硬）**：[`templates/AGENTS.md`](./templates/AGENTS.md) —— 精简全局作业规约，仅保留跨项目生效的沟通纪律、改动确认边界、Git 与删除红线、实跑验证与密钥安全，避免低频细则稀释 AI 注意力；配套 [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) 引导 AI 探测本机环境并问答偏好，自动生成零假设括号的个性化本地全局规约。
-- **第二层（按需加载，平时零占用）**：[`skills/README.md`](./skills/README.md) —— 配套按需 Skills 索引（安全删除、本地 Git 备份、双轨全盘交互巡检、全项目清理、上游对接调研、会话交接开场白），由独立 Skills 仓库统一维护。
+- **第二层（按需加载，平时零占用）**：[`skills/README.md`](./skills/README.md) —— 配套按需 Skills 索引（安全删除、本地 Git 备份、双轨全盘交互巡检、全项目清理、上游对接调研、会话交接开场白、界面方案分级出图），由独立 Skills 仓库统一维护。
 - **第三层（立项节奏器）**：[`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) —— 轻量化两拍启动提示词（先调研、盘缺口、给思路与关键分叉问答，拍板后再建仓、按规模落文档进入编码）。
 - **第四层（工程知识库，拆清归属）**：
   - [`templates/决策记录-精简母版.md`](./templates/决策记录-精简母版.md) —— 精简跨项目架构与可靠性判据母版，同时作为文档骨架与单一归属的唯一权威源；
@@ -48,7 +48,7 @@
 | --- | --- | --- | --- | --- |
 | [`templates/AGENTS.md`](./templates/AGENTS.md) | 第一层 | 作为开源母版留在模板目录；推荐经引导提示词生成个性化的本机全局规约（如 `~/.gemini/AGENTS.md`、`~/.dsh/AGENTS.md`、`~/.claude/CLAUDE.md`、`~/.codex/AGENTS.md`） | 管住日常高频纪律：优先级、中文沟通、高影响变更拍板、Git 与删除红线、实跑验证 0 跳过与防乱码 | 跨项目常驻生效，保持精干 |
 | [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) | 第一层（引导） | 留在本地模板目录，首次配置时复制发给 AI | 让 AI 只读探测本机 OS/Shell、全局规则路径与已装 Skills，并经 5 题偏好问答生成零假设括号的本机全局规约 | 首次配置或换机时执行一次 |
-| [`skills/README.md`](./skills/README.md) | 第二层 | 索引页；实际 Skills 从独立 Skills 仓库安装至 `~/.agents/skills/` | 按需承载低频或带脚本流程（安全删除、本地备份、双轨巡检、全库清理、上游对接、会话交接） | 独立 Skills 仓库按需演进 |
+| [`skills/README.md`](./skills/README.md) | 第二层 | 索引页；实际 Skills 从独立 Skills 仓库安装至 `~/.agents/skills/` | 按需承载低频或带脚本流程（安全删除、本地备份、双轨巡检、全库清理、上游对接、会话交接、界面方案分级出图） | 独立 Skills 仓库按需演进 |
 | [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) | 第三层 | 留在本地模板目录，每次新项目复制填空作首条消息 | 控住立项节奏：第一拍只调研、出方案与关键分叉问答；第二拍拍板后再建仓、按规模落文档并可选生成项目根 `AGENTS.md` | 每次新建或二开按需填空 |
 | [`templates/决策记录-精简母版.md`](./templates/决策记录-精简母版.md) | 第四层 | 技术选型定稿后复制到项目 `docs/决策记录.md` | 锁定架构与可靠性底线（单一权威源、防静默降级、时区、并发回滚、权限隔离、文档骨架） | 删去不适用小节后，以项目内版本为权威 |
 | [`templates/界面规范-模板.md`](./templates/界面规范-模板.md) | 第四层 | GUI 项目第二拍复制到项目 `docs/界面规范.md` | 收口颜色 Token、字号图标、错误文案、组件交互形态与项目破例表 | 按项目视觉风格定制，只用于 GUI 项目 |
@@ -82,7 +82,7 @@ git clone https://github.com/mmingji/ai-coding-starter-kit.git <你的 starter-k
 
 ## 配套项目
 
-- **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)**：跨 Agent 通用按需技能合集仓库，统一维护全部 6 项配套技能——`safe-delete`（零依赖 Node.js 安全删除守护脚本，与本套件 `templates/AGENTS.md` 删除红线直接联动）、`local-git-backup`、`interaction-audit`（双轨只读巡检）、`project-cleanup`、`api-integration` 与 `session-handoff`。详见 [`skills/README.md`](./skills/README.md)。
+- **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)**：跨 Agent 通用按需技能合集仓库，统一维护全部 7 项配套技能——`safe-delete`（零依赖 Node.js 安全删除守护脚本，与本套件 `templates/AGENTS.md` 删除红线直接联动）、`local-git-backup`、`interaction-audit`（双轨只读巡检）、`project-cleanup`、`api-integration`、`session-handoff` 与 `ui-proposal-visuals`（界面优化按体量分级可视化出图）。详见 [`skills/README.md`](./skills/README.md)。
 
 ## 仓库目录结构
 

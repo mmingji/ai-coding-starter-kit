@@ -15,7 +15,7 @@
 A battle-tested, **4-layer modular starter kit for bootstrapping AI-assisted software projects** with crisp boundaries, zero context bloat, and high-signal engineering guardrails:
 
 - **Layer 1 — Always-On Global Rules (Slim & Strict)**: [`templates/AGENTS.md`](./templates/AGENTS.md) — Compact cross-project guardrails covering priority, communication, high-impact approval gates, safe file deletion, Git hygiene, strict zero-skip verification, and credential/UTF-8 safety; paired with [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) so an AI agent probes your local OS/shell/skills and generates a clean, zero-placeholder machine-local global rules file.
-- **Layer 2 — On-Demand Skills (Zero Idle Overhead)**: [`skills/README.md`](./skills/README.md) — Index and reference to the companion standalone Skills repository (`safe-delete`, `local-git-backup`, dual-track `interaction-audit`, `project-cleanup`, `api-integration`, and `session-handoff`).
+- **Layer 2 — On-Demand Skills (Zero Idle Overhead)**: [`skills/README.md`](./skills/README.md) — Index and reference to the companion standalone Skills repository (`safe-delete`, `local-git-backup`, dual-track `interaction-audit`, `project-cleanup`, `api-integration`, `session-handoff`, and tiered `ui-proposal-visuals`).
 - **Layer 3 — Project Kickoff Pacer**: [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) — Lightweight Two-Phase Bootstrap prompt (surfaces gaps, architecture sketch, and key trade-offs before scaffolding or coding).
 - **Layer 4 — Modular Engineering Knowledge Base**:
   - [`templates/决策记录-精简母版.md`](./templates/决策记录-精简母版.md) — Concise cross-project architecture & reliability decision baseline (also the single source of truth for project doc skeletons);
@@ -48,7 +48,7 @@ Unstructured AI coding leads to silent assumptions, doc drift, unverified claims
 | --- | --- | --- | --- | --- |
 | [`templates/AGENTS.md`](./templates/AGENTS.md) | Layer 1 | Template kept in kit; recommended to generate your machine-local global rules file via the guided setup prompt (`~/.gemini/AGENTS.md`, `~/.dsh/AGENTS.md`, `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md`) | Enforces day-to-day discipline: approval gates, Git & deletion guardrails, honest zero-skip verification, secret & UTF-8 safety | Always active; kept intentionally concise |
 | [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) | Layer 1 (Setup) | Keep locally; copy & paste to AI on first setup | Guides AI to probe OS/shell, existing rule paths & installed skills, then generate a personalized zero-placeholder local global rules file | Run once per machine |
-| [`skills/README.md`](./skills/README.md) | Layer 2 | Reference index; install actual skills into `~/.agents/skills/` from the companion Skills repo | Progressive-disclosure workflows for deletion guardrails, Git backups, dual-track UX audits, repo cleanup, API integration, and session handoff | Maintained independently in the Skills repo |
+| [`skills/README.md`](./skills/README.md) | Layer 2 | Reference index; install actual skills into `~/.agents/skills/` from the companion Skills repo | Progressive-disclosure workflows for deletion guardrails, Git backups, dual-track UX audits, repo cleanup, API integration, session handoff, and tiered UI visual proposals | Maintained independently in the Skills repo |
 | [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) | Layer 3 | Keep locally; copy & fill as the first prompt of a new project | Enforces Two-Phase Bootstrap without overloading Phase 1 or over-documenting small tools (plus optional concise project-root `AGENTS.md` in Phase 2) | Reused per greenfield or brownfield kickoff |
 | [`templates/决策记录-精简母版.md`](./templates/决策记录-精简母版.md) | Layer 4 | Copy into `docs/决策记录.md` after tech stack sign-off | Locks high-value architecture & reliability invariants (single source of truth, no silent fallback, timezones, concurrency, auth, doc skeleton) | Pruned once per project; project copy becomes authoritative |
 | [`templates/界面规范-模板.md`](./templates/界面规范-模板.md) | Layer 4 | Copy into `docs/界面规范.md` in Phase 2 (GUI projects only) | Centralizes semantic color tokens, font/icon defaults, error copy rules, component behaviors, and explicit exceptions | Customized per GUI project |
@@ -74,7 +74,7 @@ Unstructured AI coding leads to silent assumptions, doc drift, unverified claims
 
 ## Companion Repository
 
-- **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)**: Cross-agent on-demand skills collection housing all 6 companion skills — `safe-delete` (zero-dependency Node.js recycle-bin guard pairing with `templates/AGENTS.md`), `local-git-backup`, dual-track `interaction-audit`, `project-cleanup`, `api-integration`, and `session-handoff`. See [`skills/README.md`](./skills/README.md).
+- **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)**: Cross-agent on-demand skills collection housing all 7 companion skills — `safe-delete` (zero-dependency Node.js recycle-bin guard pairing with `templates/AGENTS.md`), `local-git-backup`, dual-track `interaction-audit`, `project-cleanup`, `api-integration`, `session-handoff`, and `ui-proposal-visuals` (tiered visual comparisons & interactive prototypes for UI proposals). See [`skills/README.md`](./skills/README.md).
 
 ## License
 

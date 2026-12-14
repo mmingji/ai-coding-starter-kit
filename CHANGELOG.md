@@ -2,6 +2,12 @@
 
 本项目变更遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+## [2.2.0] - 2026-12-14
+
+### Added & Changed
+- **全局规约新增“界面方案附可视化对比图”轻量化钩子**：在 `templates/AGENTS.md` 沟通方式第 3 条补充 1 句常驻触发规则——涉及界面、配色、图标、组件或布局的优化与改版方案须按改动体量附可视化对比图或交互原型，不只给纯文字（已装 `ui-proposal-visuals` 技能则按其分级出图）。
+- **同步纳入第 7 项配套技能 `ui-proposal-visuals`**：更新 `skills/README.md`（清单扩至 7 项）、`templates/首次配置引导-提示词.md`（第一步技能探测与第二步联动问答纳入 `ui-proposal-visuals`）以及中英文 `README.md` / `README.en.md`。
+
 ## [2.1.1] - 2026-12-13
 
 ### Added & Changed
