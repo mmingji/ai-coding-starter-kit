@@ -32,13 +32,13 @@
 
 本套件通过四层解耦兼顾“纪律刚性”与“日常轻快”：
 
-![ai-coding-starter-kit v2.1 四层分层模块化架构图](./assets/four-layer-architecture.png)
+![ai-coding-starter-kit v2.2 四层分层模块化架构图](./assets/four-layer-architecture.png)
 
 ---
 
 ## 四层架构与两拍启动流程图
 
-![ai-coding-starter-kit v2.1 四层架构与两拍启动流程图](./assets/two-phase-bootstrap-flow.png)
+![ai-coding-starter-kit v2.2 四层架构与两拍启动流程图](./assets/two-phase-bootstrap-flow.png)
 
 ---
 
