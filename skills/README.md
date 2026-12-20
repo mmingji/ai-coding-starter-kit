@@ -26,7 +26,7 @@
 | `project-cleanup` | 读写清理（删文件走确认） | **全项目扫一遍**：清理无用文件（经 `safe-delete` 确认）、过时/重复注释、死代码、空函数与乱码，补齐缺失关键注释，精炼文档并对齐全库口径 | 大重构收尾、阶段合并或清理代码债时 | [`skills/project-cleanup`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/project-cleanup) |
 | `api-integration` | 调研与建档 | **上游对接与调研**：盘点本次实需接口 vs 上游全量并产出接口清单（路径/方法/已读/未读，不靠猜名检索），遇修订措辞回溯旧文不跳整篇，按四类差异对照表（双方都有 / 上游有我方未接 / 我方有上游没有 / 都没有）维护并定期瘦身《对接说明》 | 接入第三方系统或上游接口包更新时 | [`skills/api-integration`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/api-integration) |
 | `session-handoff` | 只读生成交接稿 | **会话交接开场白**：按标准结构生成简洁、可粘贴的下一会话开场白（工作区路径与状态、分支/最新提交、必读文档顺序、当前基线、待办遗留、本轮任务） | 长会话切换主题、上下文变重或跨天续作前 | [`skills/session-handoff`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/session-handoff) |
-| `ui-proposal-visuals` | **只读出图** | **界面方案按体量可视化出图**：先只读取证真实设计 Token 与源码基线，再按改动体量分级产出多版本可视化对比——**L1 局部微调**（图标/角标/明度梯度/单行控件）出紧凑局部对比卡、**L2 页面级改造**出多方案完整设备屏展板、**L3 体系级重构**出可交互多页完整原型；严守“精确 UI/色值/SVG 用 HTML+CSS+SVG 渲染，仅非几何插画用生图工具”红线，兼容多 Agent 交付 | 提出界面、配色、图标、组件、页面瘦身或 UI 重构方案前 | [`skills/ui-proposal-visuals`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/ui-proposal-visuals) |
+| `ui-proposal-visuals` | **只读出图** | **界面方案按体量可视化出图**：先只读取证真实设计 Token 与源码基线，再按改动体量分级产出多版本可视化对比——**L1 局部微调**（图标/角标/明度梯度/单行控件）出紧凑局部对比卡、**L2 页面级改造**出多方案完整设备屏展板、**L3 体系级重构**出可交互多页完整原型；严守“精确 UI/色值/SVG 用 HTML+CSS+SVG 渲染，仅非几何插画用生图工具”红线，兼容多 Agent 交付（非内嵌画板/独立页交付 L1 时正文附静态对比截图） | 提出界面、配色、图标、组件、页面瘦身或 UI 重构方案前 | [`skills/ui-proposal-visuals`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/ui-proposal-visuals) |
 
 ---
 

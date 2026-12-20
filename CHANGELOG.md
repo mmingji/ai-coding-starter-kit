@@ -7,6 +7,7 @@
 ### Changed
 - **对齐 `interaction-audit` 轨道 B 口径与清理多余修饰语**：在 `skills/README.md` 中同步更新 `interaction-audit` 轨道 B 为 6 维度（补齐结合当前项目行业背景与领域惯例的「遗漏业务场景建议」与轨道 A「中途取消」边界），并精简多余的“通用”及冗余括号标题。
 - **补齐全局规约开源母版两项高价值底线 (`templates/AGENTS.md`)**：沟通方式第 4 条补回“使用交互式选项面板时，会话正文仍保留简明说明或结论摘要”；改动与文档纪律第 4 条补回“存量真实数据变更字段或存储结构前须先明确兼容或迁移策略，不得静默丢弃旧数据”。
+- **对齐 DSH + `open-artifacts` 引导分流与 `ui-proposal-visuals` 交付口径**：在 `templates/首次配置引导-提示词.md` 中补充只读探测 DSH `open-artifacts` 插件并在仅写入 `~/.dsh/AGENTS.md` 时自动细化 `ui-proposal-visuals` → `open-artifacts` 串联规则（不影响其他工具规约）；在 `skills/README.md` 同步补充非内嵌画板交付 L1 时正文附静态对比截图说明。
 
 ## [2.2.0] - 2026-12-14
 
