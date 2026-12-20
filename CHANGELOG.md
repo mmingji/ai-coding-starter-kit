@@ -2,6 +2,11 @@
 
 本项目变更遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+## [2.2.1] - 2026-12-20
+
+### Changed
+- **对齐 `interaction-audit` 轨道 B 口径与清理多余修饰语**：在 `skills/README.md` 中同步更新 `interaction-audit` 轨道 B 为 6 维度（补齐结合当前项目行业背景与领域惯例的「遗漏业务场景建议」与轨道 A「中途取消」边界），并精简多余的“通用”及冗余括号标题。
+
 ## [2.2.0] - 2026-12-14
 
 ### Added & Changed
