@@ -32,13 +32,13 @@ Compatible with **Antigravity, DSH (DeepSeek Harness), Claude Code, Codex, Curso
 
 Unstructured AI coding leads to silent assumptions, doc drift, unverified claims, and context loss. Conversely, stuffing every pitfall and workflow macro into an always-on `AGENTS.md` causes **instruction dilution**, high day-to-day friction, and overfitting to past projects. Separating by **loading frequency and responsibility** solves both:
 
-![ai-coding-starter-kit v2.2 4-Layer Modular Architecture](./assets/four-layer-architecture.png)
+![ai-coding-starter-kit v2.3 4-Layer Modular Architecture](./assets/four-layer-architecture.png)
 
 ---
 
 ## 4-Layer Architecture & Two-Phase Bootstrap Flow
 
-![ai-coding-starter-kit v2.2 4-Layer Architecture & Two-Phase Bootstrap Flow](./assets/two-phase-bootstrap-flow.png)
+![ai-coding-starter-kit v2.3 4-Layer Architecture & Two-Phase Bootstrap Flow](./assets/two-phase-bootstrap-flow.png)
 
 ---
 
