@@ -14,9 +14,9 @@
 
 ## 独立 Skills 仓库引用
 
-> **配套 Skills 仓库**：[mmingji/ai-coding-skills](https://github.com/mmingji/ai-coding-skills)（统一维护以下全部 7 个可安装 Skill，含零依赖 Node.js 安全删除脚本与回归测试；克隆该仓库即可按需或一键装齐。）
+> **配套 Skills 仓库**：[mmingji/ai-coding-skills](https://github.com/mmingji/ai-coding-skills)（统一维护以下全部 8 个可安装 Skill，含零依赖 Node.js 安全删除脚本与回归测试；克隆该仓库即可按需或一键装齐。）
 
-### 配套 Skills 清单（7 项）
+### 配套 Skills 清单（8 项）
 
 | Skill 名称 | 权限属性 | 职责与核心能力 | 建议触发时机 | 仓库位置 |
 | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@
 | `api-integration` | 调研与建档 | **上游对接与调研**：盘点本次实需接口 vs 上游全量并产出接口清单（路径/方法/已读/未读，不靠猜名检索），遇修订措辞回溯旧文不跳整篇，按四类差异对照表（双方都有 / 上游有我方未接 / 我方有上游没有 / 都没有）维护并定期瘦身《对接说明》 | 接入第三方系统或上游接口包更新时 | [`skills/api-integration`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/api-integration) |
 | `session-handoff` | 只读生成交接稿 | **会话交接开场白**：按标准结构生成简洁、可粘贴的下一会话开场白（工作区路径与状态、分支/最新提交、必读文档顺序、当前基线、待办遗留、本轮任务） | 长会话切换主题、上下文变重或跨天续作前 | [`skills/session-handoff`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/session-handoff) |
 | `ui-proposal-visuals` | **只读出图** | **界面方案按体量可视化出图**：先只读取证真实设计 Token 与源码基线，再按改动体量分级产出多版本可视化对比——**L1 局部微调**（图标/角标/明度梯度/单行控件）出紧凑局部对比卡、**L2 页面级改造**出多方案完整设备屏展板、**L3 体系级重构**出可交互多页完整原型；严守“精确 UI/色值/SVG 用 HTML+CSS+SVG 渲染，仅非几何插画用生图工具”红线，兼容多 Agent 交付（非内嵌画板/独立页交付 L1 时正文附静态对比截图） | 提出界面、配色、图标、组件、页面瘦身或 UI 重构方案前 | [`skills/ui-proposal-visuals`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/ui-proposal-visuals) |
+| `ui-copy-trim` | 两拍读写审查（改前须确认） | **界面文案瘦身与审查**：提供界面文案 8 条删减准则（直接命名动作、不写实现口径与后台机制、只留关键不可逆后果、不解释可逆操作、不复读标题、用控件替代说明段落等）；存量清理分两拍——第一拍只读扫描输出「改前/改后」对照表与受影响测试清单，确认后第二拍最小改动落地并将脆弱字面断言迁移为行为与数据结果断言 | 编写/改版 UI 文案、存量说明文字瘦身或解耦文案脆弱断言时 | [`skills/ui-copy-trim`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/ui-copy-trim) |
 
 ---
 
