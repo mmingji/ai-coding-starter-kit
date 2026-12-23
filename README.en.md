@@ -58,6 +58,8 @@ Unstructured AI coding leads to silent assumptions, doc drift, unverified claims
 
 ## Quick Start (3 Steps)
 
+> **Modular Adoption Tip:** Already have team conventions or workflows? **No need to adopt everything wholesale** — point your AI agent at this repo to cherry-pick only the layers or clauses you need (each template embeds explicit pruning and skip rules at the top).
+
 1. **Clone the kit locally:**
    ```bash
    git clone https://github.com/mmingji/ai-coding-starter-kit.git <your-starter-kit-dir>
