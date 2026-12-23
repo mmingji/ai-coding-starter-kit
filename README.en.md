@@ -15,7 +15,7 @@
 A battle-tested, **4-layer modular starter kit for bootstrapping AI-assisted software projects** with crisp boundaries, zero context bloat, and high-signal engineering guardrails:
 
 - **Layer 1 — Always-On Global Rules (Slim & Strict)**: [`templates/AGENTS.md`](./templates/AGENTS.md) — Compact cross-project guardrails covering priority, communication, high-impact approval gates, safe file deletion, Git hygiene, strict zero-skip verification, and credential/UTF-8 safety; paired with [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) so an AI agent probes your local OS/shell/skills and generates a clean, zero-placeholder machine-local global rules file.
-- **Layer 2 — On-Demand Skills (Zero Idle Overhead)**: [`skills/README.md`](./skills/README.md) — Index and reference to the companion standalone Skills repository (`safe-delete`, `local-git-backup`, dual-track `interaction-audit`, `project-cleanup`, `api-integration`, `session-handoff`, tiered `ui-proposal-visuals`, and `ui-copy-trim`).
+- **Layer 2 — On-Demand Skills (Zero Idle Overhead)**: [`skills/README.md`](./skills/README.md) — Index and reference to the companion standalone Skills repository: 4 auto-triggered guardrails (`safe-delete`, `session-handoff`, tiered `ui-proposal-visuals`, `ui-copy-trim`) + 4 manual-only `mx-*` workflows (`mx-backup`, dual-track `mx-audit`, `mx-cleanup`, `mx-api`).
 - **Layer 3 — Project Kickoff Pacer**: [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) — Lightweight Two-Phase Bootstrap prompt (surfaces gaps, architecture sketch, and key trade-offs before scaffolding or coding).
 - **Layer 4 — Modular Engineering Knowledge Base**:
   - [`templates/决策记录-精简母版.md`](./templates/决策记录-精简母版.md) — Concise cross-project architecture & reliability decision baseline (also the single source of truth for project doc skeletons);
@@ -32,13 +32,13 @@ Compatible with **Antigravity, DSH (DeepSeek Harness), Claude Code, Codex, Curso
 
 Unstructured AI coding leads to silent assumptions, doc drift, unverified claims, and context loss. Conversely, stuffing every pitfall and workflow macro into an always-on `AGENTS.md` causes **instruction dilution**, high day-to-day friction, and overfitting to past projects. Separating by **loading frequency and responsibility** solves both:
 
-![ai-coding-starter-kit v2.3 4-Layer Modular Architecture](./assets/four-layer-architecture.png)
+![ai-coding-starter-kit v2.4 4-Layer Modular Architecture](./assets/four-layer-architecture.png)
 
 ---
 
 ## 4-Layer Architecture & Two-Phase Bootstrap Flow
 
-![ai-coding-starter-kit v2.3 4-Layer Architecture & Two-Phase Bootstrap Flow](./assets/two-phase-bootstrap-flow.png)
+![ai-coding-starter-kit v2.4 4-Layer Architecture & Two-Phase Bootstrap Flow](./assets/two-phase-bootstrap-flow.png)
 
 ---
 
@@ -74,7 +74,7 @@ Unstructured AI coding leads to silent assumptions, doc drift, unverified claims
 
 ## Companion Repository
 
-- **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)**: Cross-agent on-demand skills collection housing all 8 companion skills — `safe-delete` (zero-dependency Node.js recycle-bin guard pairing with `templates/AGENTS.md`), `local-git-backup`, dual-track `interaction-audit`, `project-cleanup`, `api-integration`, `session-handoff`, `ui-proposal-visuals` (tiered visual comparisons & interactive prototypes for UI proposals), and `ui-copy-trim` (minimal UI microcopy rules & two-phase copy audit). See [`skills/README.md`](./skills/README.md).
+- **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)**: Cross-agent on-demand skills collection housing all 8 companion skills — 4 auto-triggered guardrails (`safe-delete` recycle-bin guard pairing with `templates/AGENTS.md`, `session-handoff`, `ui-proposal-visuals`, and `ui-copy-trim`) plus 4 manual-only `mx-*` workflows (`mx-backup`, dual-track `mx-audit`, `mx-cleanup`, and `mx-api`). See [`skills/README.md`](./skills/README.md).
 
 ## License
 

@@ -2,6 +2,12 @@
 
 本项目变更遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+## [2.4.0] - 2026-12-23
+
+### Changed
+- **对齐 `ai-coding-skills` v2.0.0 触发分层与 `mx-*` 重命名**：在 `skills/README.md` 与中英文 `README.md` / `README.en.md` 中同步更新 4 项仅手动触发技能的新名称（`local-git-backup` → `mx-backup`、`interaction-audit` → `mx-audit`、`project-cleanup` → `mx-cleanup`、`api-integration` → `mx-api`，均带 `disable-model-invocation: true`），清晰区分「4 项规则联动自动触发技能 + 4 项 `mx-*` 仅手动触发技能」。
+- **升级两张 2560px 高清视觉图至 v2.4**：重绘 `assets/four-layer-architecture.png` 与 `assets/two-phase-bootstrap-flow.png`，同步体现第二层 4 项自动触发技能与 4 项 `mx-*` 手动触发技能分工。
+
 ## [2.3.0] - 2026-12-21
 
 ### Added & Changed

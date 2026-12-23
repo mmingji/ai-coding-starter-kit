@@ -32,13 +32,13 @@
 
 本套件通过四层解耦兼顾“纪律刚性”与“日常轻快”：
 
-![ai-coding-starter-kit v2.3 四层分层模块化架构图](./assets/four-layer-architecture.png)
+![ai-coding-starter-kit v2.4 四层分层模块化架构图](./assets/four-layer-architecture.png)
 
 ---
 
 ## 四层架构与两拍启动流程图
 
-![ai-coding-starter-kit v2.3 四层架构与两拍启动流程图](./assets/two-phase-bootstrap-flow.png)
+![ai-coding-starter-kit v2.4 四层架构与两拍启动流程图](./assets/two-phase-bootstrap-flow.png)
 
 ---
 
@@ -82,7 +82,7 @@ git clone https://github.com/mmingji/ai-coding-starter-kit.git <你的 starter-k
 
 ## 配套项目
 
-- **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)**：跨 Agent 通用按需技能合集仓库，统一维护全部 8 项配套技能——`safe-delete`（零依赖 Node.js 安全删除守护脚本，与本套件 `templates/AGENTS.md` 删除红线直接联动）、`local-git-backup`、`interaction-audit`（双轨只读巡检）、`project-cleanup`、`api-integration`、`session-handoff`、`ui-proposal-visuals`（界面优化按体量分级可视化出图）与 `ui-copy-trim`（界面文案瘦身与存量两拍审查）。详见 [`skills/README.md`](./skills/README.md)。
+- **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)**：跨 Agent 通用按需技能合集仓库，统一维护全部 8 项配套技能——4 项规则联动自动触发技能（`safe-delete` 安全删除守护脚本、`session-handoff` 会话交接、`ui-proposal-visuals` 界面方案按体量分级可视化出图、`ui-copy-trim` 界面文案瘦身与审查）与 4 项 `mx-*` 仅手动触发工作流（`mx-backup` 本地 Git 打包、`mx-audit` 双轨只读交互巡检、`mx-cleanup` 两拍全项目清理、`mx-api` 上游对接调研）。详见 [`skills/README.md`](./skills/README.md)。
 
 ## 仓库目录结构
 
