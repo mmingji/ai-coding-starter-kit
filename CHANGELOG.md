@@ -2,6 +2,13 @@
 
 本项目变更遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+## [2.5.1] - 2026-12-24
+
+### Changed & Fixed
+- **默认由 `git log` 代替《提交历史》（`templates/决策记录-精简母版.md` 一-1）**：明确迭代进度与变更流水默认直接归口 `git log`，不再单独维护《提交历史》文档（仅无 Git 环境或对外发布版本时按需维护 `CHANGELOG.md`）；《实施计划》仅在跨多周分阶段推进时短期使用，阶段完结后及时清理。
+- **同步 `mx-cleanup` 停更过程台账口径**：在 `skills/README.md` 同步补充 `mx-cleanup` 盘点停更/已冻结过程台账的说明。
+- **修复 GitHub Actions Node.js 20 废弃告警（`.github/workflows/validate.yml`）**：将 `actions/checkout` 与 `actions/setup-node` 升级至 `@v7` 并将运行版本升至 Node `22`。
+
 ## [2.5.0] - 2026-12-24
 
 ### Added & Changed
