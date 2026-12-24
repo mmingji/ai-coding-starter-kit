@@ -2,6 +2,12 @@
 
 本项目变更遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+## [2.5.0] - 2026-12-24
+
+### Added & Changed
+- **对齐 `ai-coding-skills` v2.1.0（9 项技能：4 自动 + 5 `mx-*` 手动）**：在 `skills/README.md` 与中英文 `README.md` / `README.en.md` 中将 `mx-api` 同步更名为 `mx-swagger`，并新增第 9 项仅手动触发技能 **`mx-noprose`**（跨 Agent 通用的规则代码化下沉与 AI 指令/文档瘦身技能）。
+- **升级两张 2560px 高清视觉图至 v2.5**：重绘 `assets/four-layer-architecture.png` 与 `assets/two-phase-bootstrap-flow.png`，同步体现第二层 4 项规则联动自动触发技能 + 5 项 `mx-*` 仅手动触发技能（含 `mx-swagger` 与 `mx-noprose`）。
+
 ## [2.4.0] - 2026-12-23
 
 ### Changed

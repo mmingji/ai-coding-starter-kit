@@ -15,7 +15,7 @@
 A battle-tested, **4-layer modular starter kit for bootstrapping AI-assisted software projects** with crisp boundaries, zero context bloat, and high-signal engineering guardrails:
 
 - **Layer 1 — Always-On Global Rules (Slim & Strict)**: [`templates/AGENTS.md`](./templates/AGENTS.md) — Compact cross-project guardrails covering priority, communication, high-impact approval gates, safe file deletion, Git hygiene, strict zero-skip verification, and credential/UTF-8 safety; paired with [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) so an AI agent probes your local OS/shell/skills and generates a clean, zero-placeholder machine-local global rules file.
-- **Layer 2 — On-Demand Skills (Zero Idle Overhead)**: [`skills/README.md`](./skills/README.md) — Index and reference to the companion standalone Skills repository: 4 auto-triggered guardrails (`safe-delete`, `session-handoff`, tiered `ui-proposal-visuals`, `ui-copy-trim`) + 4 manual-only `mx-*` workflows (`mx-backup`, dual-track `mx-audit`, `mx-cleanup`, `mx-api`).
+- **Layer 2 — On-Demand Skills (Zero Idle Overhead)**: [`skills/README.md`](./skills/README.md) — Index and reference to the companion standalone Skills repository: 4 auto-triggered guardrails (`safe-delete`, `session-handoff`, tiered `ui-proposal-visuals`, `ui-copy-trim`) + 5 manual-only `mx-*` workflows (`mx-backup`, dual-track `mx-audit`, `mx-cleanup`, `mx-swagger`, `mx-noprose`).
 - **Layer 3 — Project Kickoff Pacer**: [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) — Lightweight Two-Phase Bootstrap prompt (surfaces gaps, architecture sketch, and key trade-offs before scaffolding or coding).
 - **Layer 4 — Modular Engineering Knowledge Base**:
   - [`templates/决策记录-精简母版.md`](./templates/决策记录-精简母版.md) — Concise cross-project architecture & reliability decision baseline (also the single source of truth for project doc skeletons);
@@ -32,13 +32,13 @@ Compatible with **Antigravity, DSH (DeepSeek Harness), Claude Code, Codex, Curso
 
 Unstructured AI coding leads to silent assumptions, doc drift, unverified claims, and context loss. Conversely, stuffing every pitfall and workflow macro into an always-on `AGENTS.md` causes **instruction dilution**, high day-to-day friction, and overfitting to past projects. Separating by **loading frequency and responsibility** solves both:
 
-![ai-coding-starter-kit v2.4 4-Layer Modular Architecture](./assets/four-layer-architecture.png)
+![ai-coding-starter-kit v2.5 4-Layer Modular Architecture](./assets/four-layer-architecture.png)
 
 ---
 
 ## 4-Layer Architecture & Two-Phase Bootstrap Flow
 
-![ai-coding-starter-kit v2.4 4-Layer Architecture & Two-Phase Bootstrap Flow](./assets/two-phase-bootstrap-flow.png)
+![ai-coding-starter-kit v2.5 4-Layer Architecture & Two-Phase Bootstrap Flow](./assets/two-phase-bootstrap-flow.png)
 
 ---
 
@@ -48,7 +48,7 @@ Unstructured AI coding leads to silent assumptions, doc drift, unverified claims
 | --- | --- | --- | --- | --- |
 | [`templates/AGENTS.md`](./templates/AGENTS.md) | Layer 1 | Template kept in kit; recommended to generate your machine-local global rules file via the guided setup prompt (`~/.gemini/AGENTS.md`, `~/.dsh/AGENTS.md`, `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md`) | Enforces day-to-day discipline: approval gates, Git & deletion guardrails, honest zero-skip verification, secret & UTF-8 safety | Always active; kept intentionally concise |
 | [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) | Layer 1 (Setup) | Keep locally; copy & paste to AI on first setup | Guides AI to probe OS/shell, existing rule paths & installed skills, then generate a personalized zero-placeholder local global rules file | Run once per machine |
-| [`skills/README.md`](./skills/README.md) | Layer 2 | Reference index; install actual skills into `~/.agents/skills/` from the companion Skills repo | Progressive-disclosure workflows for deletion guardrails, Git backups, dual-track UX audits, repo cleanup, API integration, session handoff, tiered UI visual proposals, and UI copy trimming | Maintained independently in the Skills repo |
+| [`skills/README.md`](./skills/README.md) | Layer 2 | Reference index; install actual skills into `~/.agents/skills/` from the companion Skills repo | Progressive-disclosure workflows for deletion guardrails, Git backups, dual-track UX audits, repo cleanup, API integration, rule-to-code pruning, session handoff, tiered UI visual proposals, and UI copy trimming | Maintained independently in the Skills repo |
 | [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) | Layer 3 | Keep locally; copy & fill as the first prompt of a new project | Enforces Two-Phase Bootstrap without overloading Phase 1 or over-documenting small tools (plus optional concise project-root `AGENTS.md` in Phase 2) | Reused per greenfield or brownfield kickoff |
 | [`templates/决策记录-精简母版.md`](./templates/决策记录-精简母版.md) | Layer 4 | Copy into `docs/决策记录.md` after tech stack sign-off | Locks high-value architecture & reliability invariants (single source of truth, no silent fallback, timezones, concurrency, auth, doc skeleton) | Pruned once per project; project copy becomes authoritative |
 | [`templates/界面规范-模板.md`](./templates/界面规范-模板.md) | Layer 4 | Copy into `docs/界面规范.md` in Phase 2 (GUI projects only) | Centralizes semantic color tokens, font/icon defaults, error copy rules, component behaviors, and explicit exceptions | Customized per GUI project |
@@ -76,7 +76,7 @@ Unstructured AI coding leads to silent assumptions, doc drift, unverified claims
 
 ## Companion Repository
 
-- **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)**: Cross-agent on-demand skills collection housing all 8 companion skills — 4 auto-triggered guardrails (`safe-delete` recycle-bin guard pairing with `templates/AGENTS.md`, `session-handoff`, `ui-proposal-visuals`, and `ui-copy-trim`) plus 4 manual-only `mx-*` workflows (`mx-backup`, dual-track `mx-audit`, `mx-cleanup`, and `mx-api`). See [`skills/README.md`](./skills/README.md).
+- **[ai-coding-skills](https://github.com/mmingji/ai-coding-skills)**: Cross-agent on-demand skills collection housing all 9 companion skills — 4 auto-triggered guardrails (`safe-delete` recycle-bin guard pairing with `templates/AGENTS.md`, `session-handoff`, `ui-proposal-visuals`, and `ui-copy-trim`) plus 5 manual-only `mx-*` workflows (`mx-backup`, dual-track `mx-audit`, `mx-cleanup`, `mx-swagger`, and `mx-noprose`). See [`skills/README.md`](./skills/README.md).
 
 ## License
 

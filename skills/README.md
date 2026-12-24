@@ -14,9 +14,9 @@
 
 ## 独立 Skills 仓库引用
 
-> **配套 Skills 仓库**：[mmingji/ai-coding-skills](https://github.com/mmingji/ai-coding-skills)（统一维护以下全部 8 个可安装 Skill，含零依赖 Node.js 安全删除脚本与回归测试；克隆该仓库即可按需或一键装齐。）
+> **配套 Skills 仓库**：[mmingji/ai-coding-skills](https://github.com/mmingji/ai-coding-skills)（统一维护以下全部 9 个可安装 Skill，含零依赖 Node.js 安全删除脚本与回归测试；克隆该仓库即可按需或一键装齐。）
 
-### 配套 Skills 清单（8 项：4 项自动触发 + 4 项 `mx-*` 仅手动触发）
+### 配套 Skills 清单（9 项：4 项自动触发 + 5 项 `mx-*` 仅手动触发）
 
 | Skill 名称 | 触发方式 | 权限属性 | 职责与核心能力 | 建议触发时机 | 仓库位置 |
 | --- | --- | --- | --- | --- | --- |
@@ -27,7 +27,8 @@
 | `mx-backup` | **仅手动触发**（`/mx-backup`） | 只读打包归档 | 校验工作区状态后使用 `git bundle` 打包完整提交历史，盘点 `.gitignore` 中的重要素材并提示敏感文件加密（含 `disable-model-invocation: true`） | 项目阶段归档、迁移或本地冷备份时显式点名 | [`skills/mx-backup`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/mx-backup) |
 | `mx-audit` | **仅手动触发**（`/mx-audit`） | **严格只读** | **全盘交互巡检（双轨并行、分开汇报、不擅自改代码）**：<br>① **轨道 A（存量实现全链路排雷）**：按真实用户多步路径逐模块源码取证走查跨页/跨接口联动、增删改切同步与残留、空态/极值/时区/取消与弱网回滚/并发重入/遮挡滚动冲突与统计口径一致性，分级附源码依据与修复选项；<br>② **轨道 B（脱离现状的业务场景与体验缺口审视）**：主动剥离既有页面结构与历史“暂不做”惯性，结合项目行业背景与领域惯例，沿“首次上手 → 日常高频 → 长期留存”全周期从领域惯例与遗漏业务场景、高频可达与减步、归属感与首次引导、结果解释与正反馈、容错与资产安全感、长期维护成本 6 个维度，按「用户痛点 + 建议方案 + 影响面与改动量级（小/中/大）」单列供拍板（仅提醒不擅扩范围；含 `disable-model-invocation: true`） | 核心功能跑通后、提测前或评估体验断层时显式点名 | [`skills/mx-audit`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/mx-audit) |
 | `mx-cleanup` | **仅手动触发**（`/mx-cleanup`） | 读写清理（删文件走确认） | **全项目扫一遍**：清理无用文件（经 `safe-delete` 确认）、过时/重复注释、死代码、空函数与乱码，补齐缺失关键注释，精炼文档并对齐全库口径（含 `disable-model-invocation: true`） | 大重构收尾、阶段合并或清理代码债时显式点名 | [`skills/mx-cleanup`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/mx-cleanup) |
-| `mx-api` | **仅手动触发**（`/mx-api`） | 调研与建档 | **上游对接与调研**：盘点本次实需接口 vs 上游全量并产出接口清单（路径/方法/已读/未读，不靠猜名检索），遇修订措辞回溯旧文不跳整篇，按四类差异对照表（双方都有 / 上游有我方未接 / 我方有上游没有 / 都没有）维护并定期瘦身《对接说明》（含 `disable-model-invocation: true`） | 接入第三方系统或上游接口包更新时显式点名 | [`skills/mx-api`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/mx-api) |
+| `mx-swagger` | **仅手动触发**（`/mx-swagger`） | 调研与建档 | **上游对接与调研**：盘点本次实需接口 vs 上游全量并产出接口清单（路径/方法/已读/未读，不靠猜名检索），遇修订措辞回溯旧文不跳整篇，按四类差异对照表（双方都有 / 上游有我方未接 / 我方有上游没有 / 都没有）维护并定期瘦身《对接说明》（含 `disable-model-invocation: true`） | 接入第三方系统或上游接口包更新时显式点名 | [`skills/mx-swagger`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/mx-swagger) |
+| `mx-noprose` | **仅手动触发**（`/mx-noprose`） | 两拍读写治理（先守护再删文） | **规则代码化与指令瘦身**：跨 Agent 盘点 `AGENTS.md`/Skills/`docs/**` 等给 AI 看的非结构化文本，将可机械校验的规则下沉为类型、Lint、静态守护测试或校验脚本并做红灯负向验证，清理重复废话与停更过程台账（经 `safe-delete`），去双写并将人类决策记忆移出 AI 热路径（含 `disable-model-invocation: true`） | 规则文档膨胀、教训反复重说或治理 AI 上下文热路径时显式点名 | [`skills/mx-noprose`](https://github.com/mmingji/ai-coding-skills/tree/main/skills/mx-noprose) |
 
 ---
 
