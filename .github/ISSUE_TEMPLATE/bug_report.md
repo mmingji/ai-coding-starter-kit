@@ -6,7 +6,7 @@ labels: bug
 ---
 
 ## 涉及文档与条款
-- 文档名（`templates/AGENTS.md` / `templates/初始开场白-模板.md` / `templates/决策记录-精简母版.md` / `templates/界面规范-模板.md` / `templates/工程与交互避坑清单.md` / `skills/README.md`）：
+- 文档名（`templates/AGENTS.md` / `templates/首次配置引导-提示词.md` / `templates/初始开场白-模板.md` / `templates/决策记录-精简母版.md` / `templates/界面规范-模板.md` / `templates/工程与交互避坑清单.md` / `skills/README.md`）：
 - 章节或条款：
 
 ## 具体问题

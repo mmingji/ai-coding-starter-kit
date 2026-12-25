@@ -2,6 +2,18 @@
 
 本项目变更遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+## [2.5.2] - 2026-12-25
+
+### Changed & Fixed
+- **补强全局规约与决策母版细节（`templates/AGENTS.md`、`templates/决策记录-精简母版.md`、`templates/首次配置引导-提示词.md`）**：
+  - `templates/AGENTS.md` 沟通第 1 条收紧为“禁止只用内部编号、方案代号或备选选项字母，引用文档条款须带文档名”，第 3 条将半角波浪号口径由“避免使用”统一为“禁用”，第 4 条补回敢于指出“不合理”，改动第 1 条补回“引入系统级运行时”拍板门禁；
+  - `templates/决策记录-精简母版.md` 二-6 补回“密钥仅存服务端、不打包进前端或客户端产物”；
+  - `templates/首次配置引导-提示词.md` 第三步补充“已安装 `safe-delete` 时将永久删除禁令按当前 OS 具体化”。
+- **修复跨模板口径冲突与旧术语残留**：
+  - `templates/初始开场白-模板.md` 第 4 条统一「输入需求源版本」单一归属（记录在《方案设计》开头，轻量工具无《方案设计》时再落《决策记录》），与 `决策记录-精简母版.md` 一-1 一致；
+  - `README.md` 去除已废除旧术语「四出口裁剪规则」，改为“按需裁剪与跳过边界”；`.github/ISSUE_TEMPLATE/bug_report.md` 补入 `templates/首次配置引导-提示词.md`；`skills/README.md` 对齐 `ai-coding-skills` `v2.1.2` 口径。
+- **重绘修正两张 2560px 高清图**：修复 `assets/four-layer-architecture.png` 第三层底部错位文案（去除“第三拍”误写），修复 `assets/two-phase-bootstrap-flow.png` 步骤 4 笔误（“框架自检手动”→“框架自带手段”）并对齐第二拍 4 至 7 四步编号。
+
 ## [2.5.1] - 2026-12-24
 
 ### Changed & Fixed
