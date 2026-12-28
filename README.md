@@ -14,7 +14,7 @@
 
 一套从真实 AI 协作项目实战中打磨沉淀、按**加载频率与职责边界分层**的 **AI 辅助开发起手套件**：
 
-- **第一层（常驻全局，越薄越硬）**：[`templates/AGENTS.md`](./templates/AGENTS.md) —— 精简全局作业规约，仅保留跨项目生效的沟通纪律、改动确认边界、Git 与删除红线、实跑验证与密钥安全，避免低频细则稀释 AI 注意力；配套 [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) 引导 AI 探测本机环境并问答偏好，自动生成零假设括号的个性化本地全局规约。
+- **第一层（常驻全局，越薄越硬）**：[`templates/AGENTS.md`](./templates/AGENTS.md) —— 精简全局作业规约，按执行生命周期与首尾高权分为 5 块（沟通与决策、改动与文档纪律、核对/验证与收口、安全与硬红线），覆盖需求逐项核对闭环、极简界面文案与行为断言、Git 与删除红线、存量数据保护、0 跳过实跑验证与凭据/防乱码安全，避免低频细则稀释 AI 注意力；配套 [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) 引导 AI 探测本机环境并问答偏好，自动生成零假设括号的个性化本地全局规约。
 - **第二层（按需加载，平时零占用）**：[`skills/README.md`](./skills/README.md) —— 配套按需 Skills 索引（安全删除、本地 Git 备份、双轨全盘交互巡检、全项目清理、上游对接调研、规则代码化与指令瘦身、会话交接开场白、界面方案分级出图、界面文案瘦身与审查），由独立 Skills 仓库统一维护。
 - **第三层（立项节奏器）**：[`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) —— 轻量化两拍启动提示词（先调研、盘缺口、给思路与关键分叉问答，拍板后再建仓、按规模落文档进入编码）。
 - **第四层（工程知识库，拆清归属）**：
@@ -32,13 +32,13 @@
 
 本套件通过四层解耦兼顾“纪律刚性”与“日常轻快”：
 
-![ai-coding-starter-kit v2.5 四层分层模块化架构图](./assets/four-layer-architecture.png)
+![ai-coding-starter-kit v2.6 四层分层模块化架构图](./assets/four-layer-architecture.png)
 
 ---
 
 ## 四层架构与两拍启动流程图
 
-![ai-coding-starter-kit v2.5 四层架构与两拍启动流程图](./assets/two-phase-bootstrap-flow.png)
+![ai-coding-starter-kit v2.6 四层架构与两拍启动流程图](./assets/two-phase-bootstrap-flow.png)
 
 ---
 
@@ -46,7 +46,7 @@
 
 | 文件 | 所属层级 | 放哪里 | 解决什么问题 | 演进方式 |
 | --- | --- | --- | --- | --- |
-| [`templates/AGENTS.md`](./templates/AGENTS.md) | 第一层 | 作为开源母版留在模板目录；推荐经引导提示词生成个性化的本机全局规约（如 `~/.gemini/AGENTS.md`、`~/.dsh/AGENTS.md`、`~/.claude/CLAUDE.md`、`~/.codex/AGENTS.md`） | 管住日常高频纪律：优先级、中文沟通、高影响变更拍板、Git 与删除红线、实跑验证 0 跳过与防乱码 | 跨项目常驻生效，保持精干 |
+| [`templates/AGENTS.md`](./templates/AGENTS.md) | 第一层 | 作为开源母版留在模板目录；推荐经引导提示词生成个性化的本机全局规约（如 `~/.gemini/AGENTS.md`、`~/.dsh/AGENTS.md`、`~/.claude/CLAUDE.md`、`~/.codex/AGENTS.md`） | 按执行生命周期与首尾高权分 5 块管住日常高频纪律：优先级与沟通决策、范围拍板与极简文案断言、需求逐项核对闭环、0 跳过实跑与 Git 收口、文末硬红线（删文件、存量数据、凭据与防乱码） | 跨项目常驻生效，保持精干 |
 | [`templates/首次配置引导-提示词.md`](./templates/首次配置引导-提示词.md) | 第一层（引导） | 留在本地模板目录，首次配置时复制发给 AI | 让 AI 只读探测本机 OS/Shell、全局规则路径与已装 Skills，并经 5 题偏好问答生成零假设括号的本机全局规约 | 首次配置或换机时执行一次 |
 | [`skills/README.md`](./skills/README.md) | 第二层 | 索引页；实际 Skills 从独立 Skills 仓库安装至 `~/.agents/skills/` | 按需承载低频或带脚本流程（安全删除、本地备份、双轨巡检、全库清理、上游对接、规则代码化瘦身、会话交接、界面方案分级出图、界面文案瘦身） | 独立 Skills 仓库按需演进 |
 | [`templates/初始开场白-模板.md`](./templates/初始开场白-模板.md) | 第三层 | 留在本地模板目录，每次新项目复制填空作首条消息 | 控住立项节奏：第一拍只调研、出方案与关键分叉问答；第二拍拍板后再建仓、按规模落文档并可选生成项目根 `AGENTS.md` | 每次新建或二开按需填空 |
