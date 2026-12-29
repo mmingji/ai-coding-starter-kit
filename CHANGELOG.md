@@ -2,6 +2,13 @@
 
 本项目变更遵循 [Semantic Versioning](https://semver.org/) 规范。
 
+## [2.6.1] - 2026-12-29
+
+### Changed
+- **补强弹窗顶边固定防跳变的 CSS 实现级约束（`templates/界面规范-模板.md`、`templates/工程与交互避坑清单.md`）**：
+  - 在 `templates/界面规范-模板.md` 三-3 明确动态/多标签弹窗禁用垂直居中（`align-items: center`、`place-items: center`、`top: 50%` 偏移或组件库 `centered`），统一改用 `align-items: flex-start` 配固定距顶留白，并要求 `max-height` 扣除上下留白防矮屏截断；
+  - 在 `templates/工程与交互避坑清单.md` 第二章新增「弹窗顶边固定防跳变」自查项，区分大弹窗与简短定高确认窗距顶偏置口径。
+
 ## [2.6.0] - 2026-12-28
 
 ### Added & Changed
